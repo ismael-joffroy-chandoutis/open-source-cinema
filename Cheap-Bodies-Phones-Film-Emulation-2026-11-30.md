@@ -48,6 +48,22 @@ Sources: Bilal Fakhouri on r/canon, about 16 Nov 2026 (copy of 26 Nov), and his 
 
 Reading: the 5D Mark IV is the weak bet even at its price. In the same price range the 5D Mark III already records raw, and the active developers work on DIGIC 8 and DIGIC X, not DIGIC 6. Ranked as bets: R8 first, then R6 (the cheapest full-frame DIGIC X body), then the RP at about EUR 400.
 
+### Live streaming: 5D Mark IV, EOS R, EOS R8
+
+Two ways to stream from these bodies: clean HDMI into a capture device (then OBS or a hardware switcher), or USB straight into the computer.
+
+| Body | Clean HDMI output (Canon spec) | USB streaming |
+|---|---|---|
+| 5D Mark IV | Full HD only, uncompressed YCbCr 4:2:2, 8-bit; no 4K over HDMI although it records 4K internally | EOS Webcam Utility (Canon software); not a standard UVC webcam |
+| EOS R | 4K UHD up to 29.97p, uncompressed YCbCr 4:2:2, 8-bit or 10-bit; Full HD 4:2:2 8-bit up to 59.94p; mini HDMI (Type C) | EOS Webcam Utility; not a standard UVC webcam |
+| EOS R8 | 4K UHD up to 59.94p, uncompressed YCbCr 4:2:0 8-bit, or 4:2:2 10-bit with Canon Log 3 or HDR PQ; micro HDMI (Type D) | **standard UVC webcam** over USB-C (USB 3.2 Gen 2): plug and play, no Canon software needed; EOS Webcam Utility also supported |
+
+Sources: Canon Central and North Africa specification page for the 5D Mark IV; Canon Europe specification pages for the EOS R (copy of 27 Nov 2026) and the EOS R8 (copy of 14 Nov 2026); Canon U.S.A. and Canon Europe EOS Webcam Utility compatibility lists, read 30 Nov 2026 (the R8 carries the "USB/UVC connection available" note; the EOS R and 5D Mark IV do not).
+
+For any of them: disable auto power off and run from mains power (dummy battery), as Canon's own clean HDMI guide says, or the body switches off mid-stream.
+
+Reading: the 5D Mark IV is not the easier streaming body. Over HDMI it stops at 8-bit Full HD, where the EOS R gives 10-bit 4K. Over USB the two are equal, both tied to Canon's software. The R8 is the simplest: a plain UVC webcam over USB, and 10-bit 4K at up to 60p over HDMI.
+
 ## 2. Raw video on phones, and what ozcancelik built
 
 No phone app records MLV. Phone raw video lives in MotionCam's `.mcraw` container:
