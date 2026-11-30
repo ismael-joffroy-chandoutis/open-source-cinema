@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="title desc">
 <title id="title">Raw video status and used price, seven Canon bodies</title>
-<desc id="desc">Used price ranges at MPB France on 26 to 30 November 2026, coloured by raw video status: demonstrated on the 5D Mark III (264 to 524 euros) and the EOS R (659 to 769); in development on the EOS R8 (1,019 to 1,099); nothing recorded yet on the EOS RP (374 to 494), the 5D Mark IV (489 to 919), the EOS R6 (854 to 1,199) and the EOS R5 (1,379 to 2,109).</desc>
+<desc id="desc">Used price ranges at MPB France on 26 to 30 November 2026, coloured by raw video status: demonstrated on the 5D Mark III (264 to 524 euros), the EOS R (659 to 769) and, on one camera, the EOS R6 (854 to 1,199); in development on the EOS R8 (1,019 to 1,099); nothing recorded yet on the EOS RP (374 to 494), the 5D Mark IV (489 to 919) and the EOS R5 (1,379 to 2,109).</desc>
 <style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px}.h1{font-size:22px;font-weight:600}.h2{font-size:16px;font-weight:600}.b{font-weight:600}.s15{font-size:15px}.t{fill:#1f2328}.mu{fill:#59636e}.raw{fill:#c2410c}.px{fill:#0969da}.bx{fill:none;stroke:#6e7781;stroke-width:1.5}.bxr{fill:#c2410c;fill-opacity:.08;stroke:#c2410c;stroke-width:1.75}.bxp{fill:#0969da;fill-opacity:.08;stroke:#0969da;stroke-width:1.75}.bxd{fill:none;stroke:#6e7781;stroke-width:1.5;stroke-dasharray:6 4}.ln{fill:none;stroke:#6e7781;stroke-width:1.5}.lnr{fill:none;stroke:#c2410c;stroke-width:2}.lnp{fill:none;stroke:#0969da;stroke-width:2}.lnd{fill:none;stroke:#6e7781;stroke-width:1.5;stroke-dasharray:5 4}.gr{fill:none;stroke:#d0d7de;stroke-width:1}.fr{fill:#c2410c;fill-opacity:.22;stroke:#c2410c;stroke-width:1.5}.frs{fill:#c2410c}.frl{fill:#c2410c;fill-opacity:.45}.fn{fill:#6e7781}.fp{fill:#0969da}.ah{fill:#6e7781}.ahr{fill:#c2410c}.ahp{fill:#0969da}@media (prefers-color-scheme: dark){.t{fill:#e6edf3}.mu{fill:#9198a1}.raw{fill:#ff8a4c}.px{fill:#58a6ff}.bx{fill:none;stroke:#8b949e;stroke-width:1.5}.bxr{fill:#ff8a4c;fill-opacity:.08;stroke:#ff8a4c;stroke-width:1.75}.bxp{fill:#58a6ff;fill-opacity:.08;stroke:#58a6ff;stroke-width:1.75}.bxd{fill:none;stroke:#8b949e;stroke-width:1.5;stroke-dasharray:6 4}.ln{fill:none;stroke:#8b949e;stroke-width:1.5}.lnr{fill:none;stroke:#ff8a4c;stroke-width:2}.lnp{fill:none;stroke:#58a6ff;stroke-width:2}.lnd{fill:none;stroke:#8b949e;stroke-width:1.5;stroke-dasharray:5 4}.gr{fill:none;stroke:#3d444d;stroke-width:1}.fr{fill:#ff8a4c;fill-opacity:.22;stroke:#ff8a4c;stroke-width:1.5}.frs{fill:#ff8a4c}.frl{fill:#ff8a4c;fill-opacity:.45}.fn{fill:#8b949e}.fp{fill:#58a6ff}.ah{fill:#8b949e}.ahr{fill:#ff8a4c}.ahp{fill:#58a6ff}}</style>
 <text x="16" y="34" class="t h1" text-anchor="start">If every body ends up recording raw: where each one stands</text>
 <text x="16" y="58" class="mu" text-anchor="start">Used price range at MPB France (26 to 30 Nov 2026), coloured by what raw video does on the body today.</text>
@@ -27,9 +27,9 @@
 <text x="549.8" y="320" class="t" text-anchor="start">EUR 659 to 769</text>
 <text x="16" y="338" class="raw" text-anchor="start">4K lossless 10-bit, 1.7x crop</text>
 <text x="16" y="378" class="t b" text-anchor="start">EOS R6</text>
-<rect x="578.0" y="362" width="146.6" height="22" class="fn"/>
+<rect x="578.0" y="362" width="146.6" height="22" class="frs"/>
 <text x="732.6" y="378" class="t" text-anchor="start">EUR 854 to 1,199</text>
-<text x="16" y="396" class="mu" text-anchor="start">platform folder only</text>
+<text x="16" y="396" class="raw" text-anchor="start">5.5K-wide 12-bit CRX, 1 tester, 30 Nov</text>
 <text x="16" y="436" class="t b" text-anchor="start">EOS R8</text>
 <rect x="648.1" y="420" width="34.0" height="22" class="frl"/>
 <text x="690.1" y="436" class="t" text-anchor="start">EUR 1,019 to 1,099</text>
@@ -52,5 +52,5 @@
 <line x1="1150.0" y1="542" x2="1150.0" y2="548" class="ln"/>
 <text x="1150.0" y="566" class="mu" text-anchor="middle">2,200</text>
 <text x="1150" y="586" class="mu" text-anchor="end">EUR, used</text>
-<text x="16" y="614" class="mu" text-anchor="start">Sources: MPB France product pages; Magic Lantern forum and repositories; Bilal Fakhouri; Andrew Reid (EOSHD). Read 26 to 30 Nov 2026.</text>
+<text x="16" y="614" class="mu" text-anchor="start">Sources: MPB France product pages; Magic Lantern forum and repositories; Bilal Fakhouri; Andrew Reid (EOSHD). Read 26 Nov to 1 Dec 2026.</text>
 </svg>
