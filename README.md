@@ -122,7 +122,7 @@ The repository was rewritten in November 2026. It started as one long page on RA
 | [Which camera next?](Which-Camera-Next-2026-11-30.md) | Used prices, Magic Lantern status and ranked hypotheses for a body to follow or complement the 5D Mark III, including the first raw video fork for the EOS R (30 November 2026) |
 | [Cheap raw bodies, phone raw, film emulation](Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md) | Fact-check of the EUR 350 raw body idea (EOS RP, R50), raw video on phones and the tools of ozcancelik (CineFS, crop_mor3), and which open film emulation project to build on (30 November 2026) |
 
-The five English documents are dated and describe the state of things at that date.
+The six English documents are dated and describe the state of things at that date.
 
 ## How to cite
 

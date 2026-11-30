@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450" role="img" aria-labelledby="title desc">
+<title id="title">Live streaming from the 5D Mark IV, EOS R and EOS R8</title>
+<desc id="desc">Clean HDMI: 5D Mark IV Full HD 8-bit only; EOS R 4K up to 29.97p, 8 or 10-bit 4:2:2; EOS R8 4K up to 59.94p, 4:2:0 8-bit or 4:2:2 10-bit with Canon Log 3. USB: 5D Mark IV and EOS R need Canon EOS Webcam Utility; the EOS R8 is a standard UVC webcam.</desc>
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px}.h1{font-size:22px;font-weight:600}.h2{font-size:16px;font-weight:600}.b{font-weight:600}.s15{font-size:15px}.t{fill:#1f2328}.mu{fill:#59636e}.raw{fill:#c2410c}.px{fill:#0969da}.bx{fill:none;stroke:#6e7781;stroke-width:1.5}.bxr{fill:#c2410c;fill-opacity:.08;stroke:#c2410c;stroke-width:1.75}.bxp{fill:#0969da;fill-opacity:.08;stroke:#0969da;stroke-width:1.75}.bxd{fill:none;stroke:#6e7781;stroke-width:1.5;stroke-dasharray:6 4}.ln{fill:none;stroke:#6e7781;stroke-width:1.5}.lnr{fill:none;stroke:#c2410c;stroke-width:2}.lnp{fill:none;stroke:#0969da;stroke-width:2}.lnd{fill:none;stroke:#6e7781;stroke-width:1.5;stroke-dasharray:5 4}.gr{fill:none;stroke:#d0d7de;stroke-width:1}.fr{fill:#c2410c;fill-opacity:.22;stroke:#c2410c;stroke-width:1.5}.frs{fill:#c2410c}.frl{fill:#c2410c;fill-opacity:.45}.fn{fill:#6e7781}.fp{fill:#0969da}.ah{fill:#6e7781}.ahr{fill:#c2410c}.ahp{fill:#0969da}@media (prefers-color-scheme: dark){.t{fill:#e6edf3}.mu{fill:#9198a1}.raw{fill:#ff8a4c}.px{fill:#58a6ff}.bx{fill:none;stroke:#8b949e;stroke-width:1.5}.bxr{fill:#ff8a4c;fill-opacity:.08;stroke:#ff8a4c;stroke-width:1.75}.bxp{fill:#58a6ff;fill-opacity:.08;stroke:#58a6ff;stroke-width:1.75}.bxd{fill:none;stroke:#8b949e;stroke-width:1.5;stroke-dasharray:6 4}.ln{fill:none;stroke:#8b949e;stroke-width:1.5}.lnr{fill:none;stroke:#ff8a4c;stroke-width:2}.lnp{fill:none;stroke:#58a6ff;stroke-width:2}.lnd{fill:none;stroke:#8b949e;stroke-width:1.5;stroke-dasharray:5 4}.gr{fill:none;stroke:#3d444d;stroke-width:1}.fr{fill:#ff8a4c;fill-opacity:.22;stroke:#ff8a4c;stroke-width:1.5}.frs{fill:#ff8a4c}.frl{fill:#ff8a4c;fill-opacity:.45}.fn{fill:#8b949e}.fp{fill:#58a6ff}.ah{fill:#8b949e}.ahr{fill:#ff8a4c}.ahp{fill:#58a6ff}}</style>
+<text x="16" y="34" class="t h1" text-anchor="start">Streaming: HDMI into a capture device, or USB straight in</text>
+<text x="16" y="58" class="mu" text-anchor="start">Canon specifications, read 14 to 30 Nov 2026. Orange marks the simplest path.</text>
+<text x="16" y="170" class="t h2" text-anchor="start">Clean HDMI</text>
+<text x="16" y="330" class="t h2" text-anchor="start">USB</text>
+<text x="332.5" y="104" class="t h2" text-anchor="middle">5D Mark IV</text>
+<rect x="170" y="120" width="325" height="120" rx="6" class="bx"/>
+<text x="186" y="152" class="t" text-anchor="start">Full HD only</text>
+<text x="186" y="178" class="t" text-anchor="start">4:2:2, 8-bit</text>
+<text x="186" y="204" class="t" text-anchor="start">no 4K over HDMI</text>
+<rect x="170" y="280" width="325" height="96" rx="6" class="bx"/>
+<text x="186" y="312" class="t" text-anchor="start">EOS Webcam Utility</text>
+<text x="186" y="338" class="t" text-anchor="start">Canon software, not UVC</text>
+<text x="673.5" y="104" class="t h2" text-anchor="middle">EOS R</text>
+<rect x="511" y="120" width="325" height="120" rx="6" class="bxr"/>
+<text x="527" y="152" class="raw b" text-anchor="start">4K UHD up to 29.97p</text>
+<text x="527" y="178" class="t" text-anchor="start">4:2:2, 8 or 10-bit</text>
+<text x="527" y="204" class="t" text-anchor="start">mini HDMI</text>
+<rect x="511" y="280" width="325" height="96" rx="6" class="bx"/>
+<text x="527" y="312" class="t" text-anchor="start">EOS Webcam Utility</text>
+<text x="527" y="338" class="t" text-anchor="start">Canon software, not UVC</text>
+<text x="1014.5" y="104" class="t h2" text-anchor="middle">EOS R8</text>
+<rect x="852" y="120" width="325" height="120" rx="6" class="bxr"/>
+<text x="868" y="152" class="raw b" text-anchor="start">4K UHD up to 59.94p</text>
+<text x="868" y="178" class="t" text-anchor="start">4:2:0 8-bit, or 4:2:2 10-bit</text>
+<text x="868" y="204" class="t" text-anchor="start">with Canon Log 3; micro HDMI</text>
+<rect x="852" y="280" width="325" height="96" rx="6" class="bxr"/>
+<text x="868" y="312" class="raw b" text-anchor="start">standard UVC webcam</text>
+<text x="868" y="338" class="t" text-anchor="start">plug and play over USB-C</text>
+<text x="16" y="410" class="mu" text-anchor="start">For any of them: auto power off disabled and a dummy battery on mains power, or the body switches off mid-stream.</text>
+<text x="16" y="434" class="mu" text-anchor="start">Sources: Canon Central and North Africa (5D Mark IV), Canon Europe (EOS R, EOS R8), EOS Webcam Utility compatibility lists.</text>
+</svg>

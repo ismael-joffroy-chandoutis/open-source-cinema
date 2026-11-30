@@ -1,6 +1,10 @@
 # Cheap raw bodies, phone raw, film emulation: notes of 30 Nov 2026
 
+[Back to the README](README.md) · Companion: [Which camera next?](Which-Camera-Next-2026-11-30.md)
+
 Companion to [Which camera next?](Which-Camera-Next-2026-11-30.md). Same rules: every fact carries its source and the date it was read; **demonstrated** means someone recorded it or the code does it, **speculative** means inference. Nothing here was tested on a camera yet.
+
+<img src="cheap-bodies.jpg" alt="A desk with an old computer at night" width="100%">
 
 ## 1. The EUR 350 raw body: what holds and what does not
 
@@ -32,6 +36,8 @@ Verdict: the RP is the cheapest bet on Digic 8 raw, at about EUR 400. It is a be
 
 ### If every body ends up recording raw: a speculation table
 
+![Raw video status and used price, seven Canon bodies](schemas/07-raw-status-and-price.svg)
+
 Working hypothesis: Magic Lantern-style raw video will eventually reach most Canon bodies. This table ranks the bodies that have public, active work today, by what is shown, who is working on it and what a used body costs. Columns marked "speculative" are inference, not evidence.
 
 | Body | Used, MPB France | Raw today | Who is working on it | Speculative outcome |
@@ -49,6 +55,8 @@ Sources: Bilal Fakhouri on r/canon, about 16 Nov 2026 (copy of 26 Nov), and his 
 Reading: the 5D Mark IV has the right hardware and no raw work of its own yet. The lead developer says so himself: dev time, not hardware; the prerequisite for DIGIC 6 (the EDMAC rework) is being done by the official team, which makes it a credible long bet, about a year out, behind the R8. In the same price range the 5D Mark III already records raw, and the active developers work on DIGIC 8 and DIGIC X, not DIGIC 6. Anyone buying one as a bet should look for a body still on firmware 1.3.3. Ranked as bets: R8 first, then R6 (the cheapest full-frame DIGIC X body), then the RP at about EUR 400.
 
 ### Live streaming: 5D Mark IV, EOS R, EOS R8
+
+![Streaming from the 5D Mark IV, EOS R and EOS R8](schemas/08-streaming-outputs.svg)
 
 Two ways to stream from these bodies: clean HDMI into a capture device (then OBS or a hardware switcher), or USB straight into the computer.
 
@@ -104,3 +112,11 @@ Benchmark still to run, on the same 5D3 MLV clip: spektrafilm (Python) vs spectr
 ## Open questions
 
 The RP's real card write speed; whether the R5 and R6 platform folders contain any video work; the license of MotionCam's current `.mcraw` tools; the macOS support of the third-party spektrafilm OFX plugin.
+
+---
+
+State checked on 30 November 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
+
+[Back to the README](README.md) · Companion: [Which camera next?](Which-Camera-Next-2026-11-30.md)
+
+By [Ismaël Joffroy Chandoutis](https://ismaeljoffroychandoutis.com).

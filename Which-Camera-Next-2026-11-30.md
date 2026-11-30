@@ -1,6 +1,10 @@
 # Which camera next? Hypotheses, prices, Magic Lantern unlocks (30 Nov 2026)
 
+[Back to the README](README.md) · Companion: [Cheap raw bodies, phone raw, film emulation](Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md)
+
 This section is a standalone summary for readers who shoot raw on a Canon 5D Mark III with Magic Lantern and wonder what to buy next. Every price is a used price on the date given, with its source. Statuses: **demonstrated** (someone recorded it, or the code does it), **announced** (a developer says it works on their bench, no public build), **speculative** (inference). Probabilities are personal estimates over twelve months, not facts.
+
+<img src="which-camera-next.jpg" alt="A room where a chair stands at the wrong scale" width="100%">
 
 ## What changed this week
 
@@ -96,3 +100,11 @@ The EOS R at about EUR 700: Magic Lantern raw today, full-frame stills, dual pix
 ## Not verified
 
 Real raw resolution, frame rate and card speed on the 6D Mark II and 7D Mark II; in-camera card speed on the R8; the boot method used for the R8 demonstration; eBay prices; R5 recording heat in real conditions; clean HDMI on the RP; EOS Webcam Utility support for the R and RP. Manufacturer specs in the second pass come from Canon Europe and Blackmagic Design pages read the same night.
+
+---
+
+State checked on 30 November 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
+
+[Back to the README](README.md) · Companion: [Cheap raw bodies, phone raw, film emulation](Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md)
+
+By [Ismaël Joffroy Chandoutis](https://ismaeljoffroychandoutis.com).
