@@ -15,7 +15,7 @@ Compared with a 5D3 in 5.7K 1x3, the EOS R gives up field of view: its 4K modes 
 | 5D Mark III (reference) | EUR 264 to 524 | mature, active work | 5.7K 1x3 anamorphic, 3.5K crop | demonstrated |
 | EOS R | EUR 659 to 769 | public fork, one tester | 4320x2430 lossless 10-bit 23.98p (1.7x crop) | demonstrated |
 | EOS RP | EUR 374 to 494 | nothing installable; RP MMU work in PR #329 (21 Nov 2026) | none | speculative |
-| EOS R8 | EUR 999 to 1,099 | prototype; no public way to enable it | 2008x664 shown on video (6 Nov 2026); code reads 6192x3496 1:1 in 4K UHD mode (13 Nov 2026) | announced |
+| EOS R8 | EUR 1,019 to 1,099 (33 units, page copy of 29 Nov) | prototype; no public way to enable it | 2008x664 shown on video (6 Nov 2026); code reads 6192x3496 1:1 in 4K UHD mode (13 Nov 2026) | announced |
 | 6D Mark II | EUR 394 to 639 | raw module in the official dev tree; reported stable on Discord (29 Nov 2026); no release date | not verified | announced |
 | 7D Mark II | EUR 319 to 569 | raw working on the lead developer's bench, unreleased; CF benchmark above 200 MB/s | not verified | announced |
 | 5D Mark IV | EUR 489 to 919 | UI port only, unstable | none | speculative |
@@ -29,7 +29,7 @@ Price sources, all read on 30 Nov 2026: MPB France product pages (https://www.mp
 
 1. **Raw on a modern body today: EOS R (EUR 659 to 769).** 4K lossless raw at a 1.7x crop, audio, dual pixel AF while recording, EF lenses through an adapter. Risks: one tester, an unofficial fork, rare crashes documented by the author, no 1x3 mode, no full-width 4K, no FPS override. Verdict: a good companion to a 5D3, not a replacement.
 2. **A feature film in raw without depending on a fork: keep the 5D3 and add a Pocket 6K EF (EUR 774 to 1,039).** Native 6K BRAW, EF mount, no hacking. Super 35 rather than full frame. Verdict: the honest benchmark; for a shoot that must not fail, native raw at the same price beats any experimental body.
-3. **The biggest bet: EOS R8 (EUR 999 to 1,099).** Nothing installable yet. The code already reads the sensor 1:1 at 6192 px wide in 4K UHD mode, which would make it the first true successor to the 5D3 if a public way to enable Magic Lantern appears. Canon signs its firmware updates, and any boot method can be closed by an update. Verdict: buy it only if you would use an R8 without Magic Lantern.
+3. **The biggest bet: EOS R8 (EUR 1,019 to 1,099).** Nothing installable yet. The code already reads the sensor 1:1 at 6192 px wide in 4K UHD mode, which would make it the first true successor to the 5D3 if a public way to enable Magic Lantern appears. Canon signs its firmware updates, and any boot method can be closed by an update. Verdict: buy it only if you would use an R8 without Magic Lantern.
 4. **Cheapest full frame with official raw coming: 6D Mark II (EUR 394 to 639).** Single UHS-I SD slot, no 4K in stock firmware, real raw figures unpublished. Verdict: likely below the 5D3 for raw. Not a priority.
 5. **A cheap, rugged B camera: 7D Mark II (EUR 319 to 569).** Fastest card writes in the Magic Lantern family and the full module set in the dev tree, raw not yet released, APS-C. Verdict: worth it once the release ships, not before.
 
@@ -44,6 +44,53 @@ Price sources, all read on 30 Nov 2026: MPB France product pages (https://www.mp
 | 5 | 6D Mark II | first official full-frame raw on DIGIC 7 | forum, 27 and 29 Nov 2026 (Discord report, unverified) | 70% |
 | 6 | 5D Mark IV | 4K full-frame raw | none for raw; UI port in progress | 10% |
 
+## Second pass, same night: R vs RP, R5, Pocket 6K, heat
+
+### EOS R or EOS RP, assuming Magic Lantern raw reaches both
+
+The EOS R. The deciding factor is the card slot, not the crop. Raw video is limited by what the card can write. The RP has a single UHS-I SD slot (DPReview review, 2 April 2019); the R has UHS-II. On the R the fork's author measures 150 to 180 MiB/s on a V90 card, and 4K lossless 10-bit needs 75 to 105 MiB/s depending on the scene. A UHS-I bus tops out around 104 MB/s in theory. My inference, not measured: on an RP, 4K lossless would be at the limit and drop frames on detailed scenes, while full-width 1080p would be comfortable.
+
+| | EOS R | EOS RP |
+|---|---|---|
+| Used, MPB France | EUR 659 to 769 | EUR 374 to 494 |
+| Sensor | 30 MP | 26 MP |
+| Card | SD UHS-II | SD UHS-I |
+| Stock 4K crop | about 1.7x | 1.6 to 1.76x depending on the review |
+| Sensor readout | faster | very slow, about 1/8 s in silent shutter (DPReview): strong rolling shutter |
+| Battery | LP-E6N (same as the 5D3) | LP-E17, 250 shots CIPA |
+| Clean HDMI | 4K 4:2:2 8 or 10-bit, "external monitor only without information display" (Canon spec) | not re-checked |
+| Magic Lantern raw | works today (fork) | nothing installable |
+
+The RP is still a good light stills body and a streaming camera (full-width 1080p with dual pixel AF), with raw video as a bonus if it comes.
+
+### Bodies without 4K
+
+6D Mark II: no 4K except time-lapse, dual pixel AF in live view, no sensor stabilisation, digital IS only (Canon Europe spec). 7D Mark II: the Canon spec page no longer loads; no 4K, dual pixel AF, no sensor stabilisation, from memory and not re-checked.
+
+### EOS R5 against a Blackmagic Pocket 6K (manufacturer specs)
+
+| | Pocket 6K Pro (G2 same, without ND) | EOS R5 |
+|---|---|---|
+| Sensor | Super 35, 23.1 x 13 mm | full frame, 36 x 24 mm |
+| Internal raw | Blackmagic RAW 6144x3456 up to 50 fps | 12-bit RAW 8192x4320 up to 29.97 fps, full width |
+| Slow motion | 2.8K up to 120 fps in BRAW | 4K up to 120 fps, H.265 10-bit, no sound |
+| Anamorphic | 6:5 mode, 3728x3104 | none |
+| Video AF | no tracking AF in the spec, a focus button | Dual Pixel CMOS AF II with eye detection |
+| Sensor stabilisation | none in the spec | up to 8 stops |
+| ND filters | built in on the Pro (2, 4, 6 stops) | none |
+| Clip length | no limit in the spec | 29 min 59 s |
+| Media | CFast, SD UHS-II, USB-C SSD | CFexpress, SD |
+| Stills | frame from the video sensor, about 21 MP | 45 MP, 20 fps, 14-bit raw |
+| Mount | EF | RF, EF via adapter |
+| Software | DaVinci Resolve Studio licence included | |
+| Used, MPB France | G2 EUR 979 to 1,189; Pro EUR 1,249 to 1,609; original 6K EF EUR 774 to 1,039 (page copies of 18 to 25 Nov) | EUR 1,379 to 2,109 (78 units, page copy of 28 Nov) |
+
+R5 heat, from Canon's own documents: 8K RAW records about 20 minutes at 23 C from a cold start, about 45 minutes with "Auto power off temp: High" (firmware 1.6 or later, the body and card get very hot); after a cut-out, 10 minutes of rest give about 3 minutes of recording, 20 minutes give about 8. 4K 30p full width is not heat-limited. EOS R8: about 30 minutes of 4K 59.94p without heat limit at 23 C, no heat limit in other modes, clips up to 2 hours (Canon Europe spec).
+
+### If I had to pick one, Pareto
+
+The EOS R at about EUR 700: Magic Lantern raw today, full-frame stills, dual pixel AF, clean HDMI for streaming, the 5D3's battery, UHS-II. What it lacks (sensor stabilisation, full-width 4K, 8K) costs about EUR 1,000 more with an R5, which is the poor trade. The 5D3 keeps the full-width 1x3. Two things would change the pick: Magic Lantern raw becoming installable on the R8, which then moves ahead at about EUR 1,050; or a shoot that needs stabilisation and native raw, for which renting an R5 makes more sense than buying one.
+
 ## Not verified
 
-Real raw resolution, frame rate and card speed on the 6D Mark II and 7D Mark II; in-camera card speed on the R8; the boot method used for the R8 demonstration; eBay prices; manufacturer spec sheets were not re-read for this summary.
+Real raw resolution, frame rate and card speed on the 6D Mark II and 7D Mark II; in-camera card speed on the R8; the boot method used for the R8 demonstration; eBay prices; R5 recording heat in real conditions; clean HDMI on the RP; EOS Webcam Utility support for the R and RP. Manufacturer specs in the second pass come from Canon Europe and Blackmagic Design pages read the same night.
