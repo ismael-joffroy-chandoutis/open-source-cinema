@@ -11,7 +11,7 @@ The idea: buy a cheap Canon mirrorless body and let Magic Lantern unlock raw vid
 | EOS RP | EUR 374 to 494 | DIGIC 8 | SD UHS-II | platform folder `RP.160` in the official repo; open pull request #329 (21 Nov 2026) for memory remapping; no raw video | speculative |
 | EOS R | EUR 659 to 769 | DIGIC 8 | SD UHS-II | public fork records 4K lossless at a ~1.7x crop | demonstrated |
 | EOS R50 | not checked | DIGIC X, APS-C | SD UHS-I | no platform folder in the official repo, nor in the R8 development branch | nothing |
-| EOS R8 | EUR 1,019 to 1,099 | DIGIC X | SD UHS-II | development branch `digic-x-is-happening` (Bilal Fakhouri) | announced |
+| EOS R8 | EUR 1,019 to 1,099 | DIGIC X | SD UHS-II | development branch `digic-x-is-happening` (Bilal Fakhouri): 1080p30 14-bit raw recorded continuously, 6K for about one second; raw compression in progress | in development |
 | EOS R6, R5 | EUR 854 to 1,199 / 1,379 to 2,109 | DIGIC X | | platform folders `R6.150` and `R5.152` in the official repo; no public raw video | early port |
 
 Sources: Canon Europe and Canon UK specification pages for the RP (copies of 25 Nov and 15 Aug 2026), Canon USA, UK and Europe pages for the R50 (UHS-I; one Canon Indonesia brochure of May 2026 says UHS-II, the majority of Canon pages say UHS-I). Platform folders: `gh api repos/reticulatedpines/magiclantern_simplified/contents/platform` and the same call on `bilalfakhouri/magiclantern_simplified` at ref `digic-x-is-happening`, read 30 Nov 2026. Prices: MPB France product pages, copies of 28 to 30 Nov 2026.
@@ -29,6 +29,24 @@ What does not hold, today:
 Data rates, computed, for orientation: a 4096x2160 frame at 10 bits is 11.1 MB, so 265 MB/s at 23.976 fps uncompressed. The EOS R fork measures 75 to 105 MiB/s for 4K lossless 10-bit depending on the scene. A 1920x1920 frame (the 5D3 5.7K 1x3 readout) at 10 bits is 4.6 MB, 110 MB/s uncompressed.
 
 Verdict: the RP is the cheapest bet on Digic 8 raw, at about EUR 400. It is a bet on someone porting the EOS R fork, not a purchase that unlocks raw today. If the 5D Mark III already does what is needed, waiting costs nothing.
+
+### If every body ends up recording raw: a speculation table
+
+Working hypothesis: Magic Lantern-style raw video will eventually reach most Canon bodies. This table ranks the bodies that have public, active work today, by what is shown, who is working on it and what a used body costs. Columns marked "speculative" are inference, not evidence.
+
+| Body | Used, MPB France | Raw today | Who is working on it | Speculative outcome |
+|---|---|---|---|---|
+| 5D Mark III | EUR 264 to 524 | **demonstrated**: up to 5.7K in 1x3 modes | ozcancelik (crop_mor3), Bilal Fakhouri's ported modes | already there; the reference the others are measured against |
+| EOS RP | EUR 374 to 494 | none: pull request #329 (21 Nov 2026) is a step before any recording | coon42 | at best what the EOS R does: 4K at a crop, slow sensor readout |
+| 5D Mark IV | EUR 434 to 974 (68 listed) | none: base port for firmware 1.3.3 only; the ROM dumper is refused on the current firmware 1.4.0 (issue #309) | Corebee_ (user interface only) | full frame 30 Mpx, but nobody is working on raw for DIGIC 6 |
+| EOS R | EUR 659 to 769 | **demonstrated**: 4K lossless 10-bit at about 1.7x crop | Riz (rizmarino) | already there |
+| EOS R6 | EUR 854 to 1,199 | platform folder `R6.150` in the official repository; nothing shown | nobody in public | same processor family as the R8; would inherit R8 work |
+| EOS R8 | EUR 1,019 to 1,099 | **in development**: 1080p30 14-bit continuous at about 80 MB/s; 6K for about one second until compression works | Bilal Fakhouri; Andrew Reid (EOSHD) | the strongest bet: two active developers, 6K expected once compression works |
+| EOS R5 | EUR 1,379 to 2,109 | custom code runs (Andrew Reid: 3D rendering, film emulation app); no raw shown | Andrew Reid | Bilal expects the R8 compression to be "probably same" as on the R5 |
+
+Sources: Bilal Fakhouri on r/canon, about 16 Nov 2026 (copy of 26 Nov), and his video "Canon R8 runs Magic Lantern and records RAW video!" (6 Nov 2026); Andrew Reid, "Raw video coming to the Canon EOS R8", EOSHD, 20 Nov 2026, and the EOSHD forum topic "A little something I've been working on for EOS R8..."; Magic Lantern forum, 5D Mark IV topic, messages of 4 Mar and 7 May 2026 by names_are_hard ("The problem for this cam is dev time, not hardware"); `gh api` on the official repository and on Bilal's branch, 30 Nov 2026. Prices: MPB France product pages, copies of 26 to 30 Nov 2026.
+
+Reading: the 5D Mark IV is the weak bet even at its price. In the same price range the 5D Mark III already records raw, and the active developers work on DIGIC 8 and DIGIC X, not DIGIC 6. Ranked as bets: R8 first, then R6 (the cheapest full-frame DIGIC X body), then the RP at about EUR 400.
 
 ## 2. Raw video on phones, and what ozcancelik built
 
