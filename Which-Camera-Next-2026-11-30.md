@@ -48,13 +48,15 @@ Price sources, all read on 30 Nov 2026: MPB France product pages (https://www.mp
 
 ### EOS R or EOS RP, assuming Magic Lantern raw reaches both
 
-The EOS R. The deciding factor is the card slot, not the crop. Raw video is limited by what the card can write. The RP has a single UHS-I SD slot (DPReview review, 2 April 2019); the R has UHS-II. On the R the fork's author measures 150 to 180 MiB/s on a V90 card, and 4K lossless 10-bit needs 75 to 105 MiB/s depending on the scene. A UHS-I bus tops out around 104 MB/s in theory. My inference, not measured: on an RP, 4K lossless would be at the limit and drop frames on detailed scenes, while full-width 1080p would be comfortable.
+The EOS R today, because it is the only one of the two with raw video you can install. Correction (30 Nov 2026, evening): an earlier version of this section said the RP has a UHS-I slot, after the DPReview review of 2 April 2019. Canon's own specification pages say "1x SD/SDHC/SDXC and UHS-II" (https://www.canon-europe.com/cameras/eos-rp/specifications/ and https://www.canon.co.uk/cameras/eos-rp/specifications/, page copies of 25 Nov and 15 Aug 2026). The manufacturer page wins, so the card is no longer what separates the two. The RP's real write speed in camera has not been measured by anyone I could find. On the R the fork's author measures 150 to 180 MiB/s on a V90 card, and 4K lossless 10-bit needs 75 to 105 MiB/s depending on the scene.
+
+What still separates them: the RP's sensor readout is very slow (about 1/8 s in silent shutter, DPReview), which means strong rolling shutter and probably caps the frame rate of any full-width raw mode; nothing is installable on the RP yet (one open pull request, #329, 21 Nov 2026, makes memory remapping work, a step before any raw work); and the RP uses the small LP-E17 battery. Both bodies are DIGIC 8, so the EOS R fork is the closest starting point for an RP port. Hypothesis, not demonstrated: an RP port could reach EOS R-like modes (4K lossless at a crop, full-width 1080p to 2.3K), with more rolling shutter. Full-width 4K to 6K raw on an RP is not supported by any evidence today.
 
 | | EOS R | EOS RP |
 |---|---|---|
 | Used, MPB France | EUR 659 to 769 | EUR 374 to 494 |
 | Sensor | 30 MP | 26 MP |
-| Card | SD UHS-II | SD UHS-I |
+| Card | SD UHS-II | SD UHS-II (Canon spec; corrected 30 Nov, was UHS-I) |
 | Stock 4K crop | about 1.7x | 1.6 to 1.76x depending on the review |
 | Sensor readout | faster | very slow, about 1/8 s in silent shutter (DPReview): strong rolling shutter |
 | Battery | LP-E6N (same as the 5D3) | LP-E17, 250 shots CIPA |

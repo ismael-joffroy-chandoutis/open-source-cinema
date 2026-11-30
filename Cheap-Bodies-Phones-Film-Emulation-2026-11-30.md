@@ -1,0 +1,72 @@
+# Cheap raw bodies, phone raw, film emulation: notes of 30 Nov 2026
+
+Companion to [Which camera next?](Which-Camera-Next-2026-11-30.md). Same rules: every fact carries its source and the date it was read; **demonstrated** means someone recorded it or the code does it, **speculative** means inference. Nothing here was tested on a camera yet.
+
+## 1. The EUR 350 raw body: what holds and what does not
+
+The idea: buy a cheap Canon mirrorless body and let Magic Lantern unlock raw video in every mode, as the 5D Mark III did ten years ago.
+
+| Body | Used, MPB France | Processor | Card (Canon spec) | Magic Lantern today | Status |
+|---|---|---|---|---|---|
+| EOS RP | EUR 374 to 494 | DIGIC 8 | SD UHS-II | platform folder `RP.160` in the official repo; open pull request #329 (21 Nov 2026) for memory remapping; no raw video | speculative |
+| EOS R | EUR 659 to 769 | DIGIC 8 | SD UHS-II | public fork records 4K lossless at a ~1.7x crop | demonstrated |
+| EOS R50 | not checked | DIGIC X, APS-C | SD UHS-I | no platform folder in the official repo, nor in the R8 development branch | nothing |
+| EOS R8 | EUR 1,019 to 1,099 | DIGIC X | SD UHS-II | development branch `digic-x-is-happening` (Bilal Fakhouri) | announced |
+| EOS R6, R5 | EUR 854 to 1,199 / 1,379 to 2,109 | DIGIC X | | platform folders `R6.150` and `R5.152` in the official repo; no public raw video | early port |
+
+Sources: Canon Europe and Canon UK specification pages for the RP (copies of 25 Nov and 15 Aug 2026), Canon USA, UK and Europe pages for the R50 (UHS-I; one Canon Indonesia brochure of May 2026 says UHS-II, the majority of Canon pages say UHS-I). Platform folders: `gh api repos/reticulatedpines/magiclantern_simplified/contents/platform` and the same call on `bilalfakhouri/magiclantern_simplified` at ref `digic-x-is-happening`, read 30 Nov 2026. Prices: MPB France product pages, copies of 28 to 30 Nov 2026.
+
+What holds:
+- The RP has the same processor family as the EOS R, where raw video now works. The R fork is the natural starting point for a port.
+- The RP's card slot is UHS-II according to Canon. An earlier note here said UHS-I, after a 2019 review; it has been corrected. The card is not the blocker it seemed.
+
+What does not hold, today:
+- Nothing is installable on the RP. The only open work is a memory-remapping pull request, a step before any raw recording.
+- The RP's sensor reads out slowly (about 1/8 s in silent shutter, DPReview). Expect strong rolling shutter, and probably lower frame rates in full-width modes.
+- No evidence supports full-width 4K to 6K raw on the RP. The best reasonable hope is what the EOS R does now: 4K lossless at a crop, full-width lower resolutions.
+- The R50 is a different family (DIGIC X, APS-C, UHS-I) with no port started anywhere.
+
+Data rates, computed, for orientation: a 4096x2160 frame at 10 bits is 11.1 MB, so 265 MB/s at 23.976 fps uncompressed. The EOS R fork measures 75 to 105 MiB/s for 4K lossless 10-bit depending on the scene. A 1920x1920 frame (the 5D3 5.7K 1x3 readout) at 10 bits is 4.6 MB, 110 MB/s uncompressed.
+
+Verdict: the RP is the cheapest bet on Digic 8 raw, at about EUR 400. It is a bet on someone porting the EOS R fork, not a purchase that unlocks raw today. If the 5D Mark III already does what is needed, waiting costs nothing.
+
+## 2. Raw video on phones, and what ozcancelik built
+
+No phone app records MLV. Phone raw video lives in MotionCam's `.mcraw` container:
+- **MotionCam Pro** (Mirsad Makalic): raw video on Android, and on iPhone since 2026 (App Store, USD 29.99, iOS 18+; https://motioncamapp.com/, read 30 Nov 2026). The early Android app was open source (DIYPhotography, 3 Dec 2021); the current Pro app is a paid app.
+- **RAW Cam** (Lead the way, Zagreb): iPhone, open-gate CinemaDNG and `.mcraw` (CineD, 20 Jul 2026). One App Store reviewer reports that MLV App shows a black frame on its files while MotionCam Tools works.
+- **MLV App** reads `.mcraw` as well as MLV (Epic Tutorials guide, 3 Jul 2026).
+
+ozcancelik (Özcan Çelik), GitHub inventory read on 30 Nov 2026 (`gh api users/ozcancelik/repos`):
+
+| Repo | What it does | License | Activity | Good | Weak or risky |
+|---|---|---|---|---|---|
+| [CineFS](https://github.com/ozcancelik/CineFS) | Mounts MLV, MotionCam `.mcraw` and (experimental) `.braw` as virtual CinemaDNG folders for Resolve, Premiere, After Effects. macOS (built-in NFS client, no macFUSE) and Windows (WinFsp) | Apache-2.0 | created 18 Nov 2026, 41 commits, v0.2.0 on 22 Nov, 3 stars | LJ92 frames passed through without decoding; dual ISO, hot pixels and vertical stripes repaired per clip; focus-pixel maps; the only tool that mounts MLV and phone raw in one app; signed macOS build | v0.x, twelve days old; `.braw` colour approximate by the author's own note; unsigned Windows build |
+| [crop_mor3](https://github.com/ozcancelik/crop_mor3) | Port of Bilal Fakhouri's EOS M crop modes to the 5D Mark III: 1:1 up to 3.5K, 1x3 up to 5.7K, 3x3 up to 60p; rewritten `mlv_play`; optimised LJ92 Huffman tables | GPL-2.0 | created 25 Nov 2026, v0.4.0 on 27 Nov | WYSIWYG live view in 1x3; smaller lossless files (author: -15 to -25% at 12-bit) | the author's own warning: register values found with an AI model, "not independently verified", tested only on his bodies |
+| other repos | Turkish speech recognition and text-to-speech in the browser, web forms | | | not raw video | |
+
+The phone app attributed to him does not exist in his public repositories: what he made for phones is the `.mcraw` reader inside CineFS.
+
+## 3. Film emulation: which open repository to build on
+
+Read on 30 Nov 2026 with `gh api` (stars, last push, license). Measured: nothing yet. Every quality statement below comes from the projects' own documentation.
+
+| Project | Approach | Host | License | Activity | Notes |
+|---|---|---|---|---|---|
+| [spektrafilm](https://github.com/andreavolpato/spektrafilm) (formerly agx-emulsion) | spectral model from manufacturer datasheets: exposure, development, print, scan | Python reference; Vulkan port in vkdt; LUT bridge in ART; OFX plugin by a third party | GPL-3.0 | 2,489 stars, v0.3.3 (6 Jun 2026), last push 14 Jul 2026 | the reference model the others build on |
+| [Film-Juicer](https://github.com/oldandangry/Film-Juicer) | spektrafilm as a Resolve OFX plugin, 81 wavelengths, grain and diffusion per stage | Resolve, Windows and Linux, NVIDIA CUDA only | GPL-3.0 | v1.1.1 (25 Sep 2026), push 30 Nov 2026, 1 fork | does not run on a Mac |
+| [spectral_film_lut](https://github.com/JanLohse/spectral_film_lut) | spectral pipeline from datasheets, exported as LUT files | Python GUI, any host that reads LUTs | MIT | 138 stars, v0.19.2 (25 Nov 2026) | runs on a Mac; a LUT cannot carry grain, halation or exposure-dependent behaviour |
+| [Filmulator](https://github.com/CarVac/filmulator-gui) | simulates development of the latent image, stills raw editor | standalone | not stated on GitHub | 780 stars, push 29 Nov 2026 | stills tool, not a video pipeline |
+| [utility-dctls](https://github.com/thatcherfreeman/utility-dctls) | creative and utility DCTLs for Resolve | Resolve | MIT | 453 stars, push 28 Oct 2026 | building blocks, not a film model |
+| [M-Film](https://github.com/rizmarino/mfilm-canon-film-simulation-eosr) | in-camera film-camera interface for Magic Lantern bodies, 68 stocks | Canon + Magic Lantern | GPL-2.0 | created 28 Nov 2026 | stills workflow on the camera, by the EOS R fork author |
+| [t3mujinpack](https://github.com/t3mujinpack/t3mujinpack) | darktable presets | darktable | not stated | 1,100 stars, last push 2 Apr 2025 | stills, inactive since 2025 |
+
+Avoid: a repository titled "Colourlab AI Suite Full Version Download" appears in GitHub search for film emulation. It presents itself as a free download of a commercial product, which is the usual pattern of malware repositories. Not opened.
+
+Recommendation for an MLV → CinemaDNG → Resolve pipeline on a Mac: build on **spektrafilm** as the model, and use **spectral_film_lut** to export LUTs for Resolve now. Reason: spektrafilm is the most used spectral model, other projects already port it (vkdt, OFX, ART), and it is the source of truth for the look; spectral_film_lut runs on macOS today. Inverse case: on a Windows or Linux machine with an NVIDIA card, **Film-Juicer** gives the full model inside Resolve, grain and halation included, and is better than any LUT.
+
+Benchmark still to run, on the same 5D3 MLV clip: spektrafilm (Python) vs spectral_film_lut LUT vs Film-Juicer (Windows tower): render time per frame, and a side-by-side on skin, highlights and greens. Not run yet: it needs installing Python packages.
+
+## Open questions
+
+The RP's real card write speed; whether the R5 and R6 platform folders contain any video work; the license of MotionCam's current `.mcraw` tools; the macOS support of the third-party spektrafilm OFX plugin.
