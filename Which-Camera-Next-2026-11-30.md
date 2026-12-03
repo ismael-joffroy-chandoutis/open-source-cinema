@@ -50,6 +50,8 @@ Price sources, all read on 30 Nov 2026: MPB France product pages (https://www.mp
 
 Sources for the EOS M6 Mark II row, read 3 Dec 2026: https://github.com/ilia3101/MLV-App/commit/84acdbe075 (file `src/mlv/camid/camera_id.c`) and https://github.com/reticulatedpines/magiclantern_simplified/issues/336.
 
+![Chance of an installable raw build within 12 months, six Canon bodies](schemas/10-unlock-chances.svg)
+
 ## Second pass, same night: R vs RP, R5, Pocket 6K, heat
 
 ### EOS R or EOS RP, assuming Magic Lantern raw reaches both
@@ -105,7 +107,7 @@ Real raw resolution, frame rate and card speed on the 6D Mark II and 7D Mark II;
 
 ---
 
-State checked on 3 December 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
+State checked on 4 December 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
 
 [Back to the README](README.md) · Companion: [Cheap raw bodies, phone raw, film emulation](Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md)
 

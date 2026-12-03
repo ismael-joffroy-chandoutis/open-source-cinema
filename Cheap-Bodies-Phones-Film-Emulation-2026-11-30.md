@@ -99,6 +99,9 @@ Sources: App Store pages of CinemaKit, RAW Cam and srRAW, cinemakit.app, Apple N
 
 What one minute weighs on an iPhone 17 Pro Max, 4K or full sensor, 30 fps:
 
+![One minute on an iPhone 17 Pro Max, by recording format](schemas/09-iphone-formats.svg)
+
+
 | Format | One minute | On a 2 TB SSD | White balance and ISO after the shot | Where it records | Source |
 |---|---|---|---|---|---|
 | HEVC, 4K | more than 175 MB | about 190 h | no | internal | Apple |

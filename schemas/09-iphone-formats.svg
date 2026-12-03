@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="title desc">
+<title id="title">One minute of video on an iPhone 17 Pro Max, by recording format</title>
+<desc id="desc">File size of one minute at 30 fps, 4K or full sensor. Apple figures: HEVC more than 175 MB, ProRes 422 HQ more than 6.6 GB, ProRes RAW more than 10 GB, ProRes RAW HQ more than 15 GB. Calculated: MLV lossless about 17 GB, CinemaDNG 12-bit about 34.5 GB. CKRAW not published. Raw formats keep white balance and exposure adjustable in post.</desc>
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px}.h1{font-size:22px;font-weight:600}.h2{font-size:16px;font-weight:600}.b{font-weight:600}.s15{font-size:15px}.t{fill:#1f2328}.mu{fill:#59636e}.raw{fill:#c2410c}.px{fill:#0969da}.bx{fill:none;stroke:#6e7781;stroke-width:1.5}.bxr{fill:#c2410c;fill-opacity:.08;stroke:#c2410c;stroke-width:1.75}.bxp{fill:#0969da;fill-opacity:.08;stroke:#0969da;stroke-width:1.75}.bxd{fill:none;stroke:#6e7781;stroke-width:1.5;stroke-dasharray:6 4}.ln{fill:none;stroke:#6e7781;stroke-width:1.5}.lnr{fill:none;stroke:#c2410c;stroke-width:2}.lnp{fill:none;stroke:#0969da;stroke-width:2}.lnd{fill:none;stroke:#6e7781;stroke-width:1.5;stroke-dasharray:5 4}.gr{fill:none;stroke:#d0d7de;stroke-width:1}.fr{fill:#c2410c;fill-opacity:.22;stroke:#c2410c;stroke-width:1.5}.frs{fill:#c2410c}.frl{fill:#c2410c;fill-opacity:.45}.fn{fill:#6e7781}.fp{fill:#0969da}.ah{fill:#6e7781}.ahr{fill:#c2410c}.ahp{fill:#0969da}@media (prefers-color-scheme: dark){.t{fill:#e6edf3}.mu{fill:#9198a1}.raw{fill:#ff8a4c}.px{fill:#58a6ff}.bx{fill:none;stroke:#8b949e;stroke-width:1.5}.bxr{fill:#ff8a4c;fill-opacity:.08;stroke:#ff8a4c;stroke-width:1.75}.bxp{fill:#58a6ff;fill-opacity:.08;stroke:#58a6ff;stroke-width:1.75}.bxd{fill:none;stroke:#8b949e;stroke-width:1.5;stroke-dasharray:6 4}.ln{fill:none;stroke:#8b949e;stroke-width:1.5}.lnr{fill:none;stroke:#ff8a4c;stroke-width:2}.lnp{fill:none;stroke:#58a6ff;stroke-width:2}.lnd{fill:none;stroke:#8b949e;stroke-width:1.5;stroke-dasharray:5 4}.gr{fill:none;stroke:#3d444d;stroke-width:1}.fr{fill:#ff8a4c;fill-opacity:.22;stroke:#ff8a4c;stroke-width:1.5}.frs{fill:#ff8a4c}.frl{fill:#ff8a4c;fill-opacity:.45}.fn{fill:#8b949e}.fp{fill:#58a6ff}.ah{fill:#8b949e}.ahr{fill:#ff8a4c}.ahp{fill:#58a6ff}}</style>
+<text x="16" y="34" class="t h1">One minute on an iPhone 17 Pro Max, 30 fps</text>
+<text x="16" y="60" class="mu s15">Orange: raw, white balance and exposure stay adjustable in post. Grey: the look is fixed at the shot. Hatched: calculated, not published.</text>
+<defs><pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="8" class="frs"/></pattern></defs>
+<text x="270" y="100" class="mu">size of one minute</text><text x="1184" y="100" class="mu" text-anchor="end">2 TB lasts</text>
+<text x="258" y="139" class="t" text-anchor="end">HEVC, 4K</text>
+<rect x="270" y="120" width="690" height="28" class="gr"/>
+<rect x="270" y="120" width="3.5" height="28" class="fn"/>
+<text x="281.5" y="139" class="t b">175 MB</text>
+<text x="1184" y="139" class="t" text-anchor="end">190 h</text>
+<text x="258" y="185" class="t" text-anchor="end">ProRes 422 HQ, 4K</text>
+<rect x="270" y="166" width="690" height="28" class="gr"/>
+<rect x="270" y="166" width="132.0" height="28" class="fn"/>
+<text x="410.0" y="185" class="t b">6.6 GB</text>
+<text x="1184" y="185" class="t" text-anchor="end">5 h</text>
+<text x="258" y="231" class="t" text-anchor="end">ProRes RAW, Open Gate</text>
+<rect x="270" y="212" width="690" height="28" class="gr"/>
+<rect x="270" y="212" width="200.0" height="28" class="frs"/>
+<text x="478.0" y="231" class="t b">10 GB</text>
+<text x="1184" y="231" class="t" text-anchor="end">3 h 20</text>
+<text x="258" y="277" class="t" text-anchor="end">ProRes RAW HQ, Open Gate</text>
+<rect x="270" y="258" width="690" height="28" class="gr"/>
+<rect x="270" y="258" width="300.0" height="28" class="frs"/>
+<text x="578.0" y="277" class="t b">15 GB</text>
+<text x="1184" y="277" class="t" text-anchor="end">2 h 13</text>
+<text x="258" y="323" class="t" text-anchor="end">MLV lossless, Open Gate</text>
+<rect x="270" y="304" width="690" height="28" class="gr"/>
+<rect x="270" y="304" width="346.0" height="28" class="frl"/>
+<rect x="270" y="304" width="346.0" height="28" fill="url(#h)" opacity=".5"/>
+<text x="624.0" y="323" class="t b">about 17 GB</text>
+<text x="1184" y="323" class="t" text-anchor="end">1 h 55</text>
+<text x="258" y="369" class="t" text-anchor="end">CinemaDNG 12-bit</text>
+<rect x="270" y="350" width="690" height="28" class="gr"/>
+<rect x="270" y="350" width="690.0" height="28" class="frl"/>
+<rect x="270" y="350" width="690.0" height="28" fill="url(#h)" opacity=".5"/>
+<text x="968.0" y="369" class="t b">about 34.5 GB</text>
+<text x="1184" y="369" class="t" text-anchor="end">58 min</text>
+<text x="258" y="415" class="t" text-anchor="end">CKRAW</text>
+<rect x="270" y="396" width="690" height="28" class="gr"/>
+<rect x="270" y="396" width="690" height="28" class="bxd"/><text x="280" y="415" class="mu">not published</text>
+<text x="1184" y="415" class="t" text-anchor="end"></text>
+<text x="16" y="472" class="mu">Sources: Apple, Final Cut Camera user guide, "Set the video format", read 3 Dec 2026. MLV and CinemaDNG: 4224 x 3024 photosites, 12 bits, 30 fps;</text>
+<text x="16" y="494" class="mu">MLV lossless taken as about half of uncompressed, per CinemaKit. "2 TB lasts" is 2,000 GB divided by one minute, no margin.</text>
+</svg>
