@@ -43,10 +43,12 @@ Price sources, all read on 30 Nov 2026: MPB France product pages (https://www.mp
 |---|---|---|---|---|
 | 1 | EOS R8 | full-sensor 6K raw | `src/raw.c`, branch `digic-x-is-happening` of bilalfakhouri/magiclantern_simplified (13 Nov 2026); demo video (6 Nov 2026) | 25% for a public build, 10% for reliable full-width 6K |
 | 2 | EOS R | 4K lossless raw | public fork and test notes (29 to 30 Nov 2026) | 60% for a fork stable across bodies; 15% for wider than the 1.7x crop |
-| 3 | EOS M6 Mark II | APS-C 32 MP raw on DIGIC 8 | official status update, 26 Oct 2026: "almost, but not quite, works for raw video" | 35% |
+| 3 | EOS M6 Mark II | APS-C 32 MP raw on DIGIC 8 | official status update, 26 Oct 2026: "almost, but not quite, works for raw video"; MLV App now identifies the body and carries its colour matrices (commit "Canon EOS M6 Mark II added", 3 Dec 2026, demonstrated in the code, not yet in a release: the latest is 1.16); menu work continues in the main repository (issue #336, 3 Dec 2026, sub-menus open with the Info key) | 35% |
 | 4 | 7D Mark II | 14-bit raw with crop modes on CF above 200 MB/s | official dev tree module list; forum, 26 Oct 2026 | 50% |
 | 5 | 6D Mark II | first official full-frame raw on DIGIC 7 | forum, 27 and 29 Nov 2026 (Discord report, unverified) | 70% |
 | 6 | 5D Mark IV | 4K full-frame raw | none for raw; UI port in progress | 10% |
+
+Sources for the EOS M6 Mark II row, read 3 Dec 2026: https://github.com/ilia3101/MLV-App/commit/84acdbe075 (file `src/mlv/camid/camera_id.c`) and https://github.com/reticulatedpines/magiclantern_simplified/issues/336.
 
 ## Second pass, same night: R vs RP, R5, Pocket 6K, heat
 
@@ -103,7 +105,7 @@ Real raw resolution, frame rate and card speed on the 6D Mark II and 7D Mark II;
 
 ---
 
-State checked on 30 November 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
+State checked on 3 December 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
 
 [Back to the README](README.md) · Companion: [Cheap raw bodies, phone raw, film emulation](Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md)
 
