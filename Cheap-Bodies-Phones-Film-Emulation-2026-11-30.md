@@ -75,7 +75,7 @@ Reading: the 5D Mark IV is not the easier streaming body. Over HDMI it stops at 
 
 ## 2. Raw video on phones, and what ozcancelik built
 
-No phone app records MLV. Phone raw video lives in MotionCam's `.mcraw` container:
+Phone raw video comes in three containers: MotionCam's `.mcraw`, Apple ProRes RAW, and MLV, which one iPhone app records (CinemaKit, see the correction below; this line said until 3 Dec 2026 that no phone app records MLV):
 - **MotionCam Pro** (Mirsad Makalic): raw video on Android, and on iPhone since 2026 (App Store, USD 29.99, iOS 18+; https://motioncamapp.com/, read 30 Nov 2026). The early Android app was open source (DIYPhotography, 3 Dec 2021); the current Pro app is a paid app.
 - **RAW Cam** (Lead the way, Zagreb): iPhone, open-gate CinemaDNG and `.mcraw` (CineD, 20 Jul 2026). One App Store reviewer reports that MLV App shows a black frame on its files while MotionCam Tools works.
 - **MLV App** reads `.mcraw` as well as MLV (Epic Tutorials guide, 3 Jul 2026).
@@ -94,6 +94,38 @@ Correction of 3 Dec 2026: the phone app exists, outside his public repositories.
 Other raw recorders on a recent iPhone, read the same day: Apple's Final Cut Camera 2.0 (free) and Blackmagic Camera (free) record Apple ProRes RAW on the iPhone 17 Pro and Pro Max, to an external SSD only; RAW Cam records `.mcraw` (see above); srRAW (CinemaDNG) lists the iPhone 15 Pro and 16 Pro only, and an App Store review of April 2026 says it does not run on the 17 Pro Max.
 
 Sources: App Store pages of CinemaKit, RAW Cam and srRAW, cinemakit.app, Apple Newsroom (9 Sep 2025) and Apple Support "About Apple ProRes on iPhone" (10 Nov 2026), read 3 Dec 2026.
+
+### Recording formats on an iPhone, model by model (read 3 Dec 2026)
+
+What one minute weighs on an iPhone 17 Pro Max, 4K or full sensor, 30 fps:
+
+| Format | One minute | On a 2 TB SSD | White balance and ISO after the shot | Where it records | Source |
+|---|---|---|---|---|---|
+| HEVC, 4K | more than 175 MB | about 190 h | no | internal | Apple |
+| ProRes 422 HQ, 4K | more than 6.6 GB | about 5 h | no | internal at 4K30, external SSD at 4K60 and 4K120 | Apple |
+| ProRes RAW, Open Gate | more than 10 GB | about 3 h 20 | yes | external SSD only | Apple |
+| ProRes RAW HQ, Open Gate | more than 15 GB | about 2 h 13 | yes | external SSD only | Apple |
+| MLV lossless, Open Gate (CinemaKit) | about 17 GB, calculated | about 1 h 55 | yes | internal or SSD | calculation |
+| CinemaDNG 12-bit, uncompressed | about 34.5 GB, calculated | about 58 min | yes | internal or SSD | calculation |
+| CKRAW (CinemaKit) | not published | | yes | internal or SSD | |
+
+Apple figures: Final Cut Camera user guide, "Set the video format", read 3 Dec 2026. CinemaDNG: 4224 x 3024 photosites x 12 bits x 30 fps. MLV lossless: about half of that, from CinemaKit's own statement that lossless compression roughly halves file size. Neither is a measurement. CKRAW plays only in CinemaKit and CinemaKit Studio, so keep MLV as the original.
+
+Which iPhone records what:
+
+| iPhone | ProRes | ProRes RAW | Third-party raw | Port |
+|---|---|---|---|---|
+| 12 Pro | no | no | RAW Cam, with limits (user report) | Lightning, USB 2 |
+| 13 Pro, 14 Pro | internal 4K30 (1080p30 on 128 GB) | no | RAW Cam | Lightning, USB 2 |
+| 15 Pro | internal 4K30, SSD 4K60 | no | RAW Cam, srRAW | USB-C, 10 Gb/s |
+| 16 Pro | internal 4K30, SSD 4K120 | no | RAW Cam, srRAW | USB-C, 10 Gb/s |
+| 17 Pro, 17 Pro Max | internal 4K30, SSD 4K120 | SSD, Open Gate up to 60 fps, 17:9 up to 120 fps | CinemaKit (model not named), RAW Cam | USB-C, 10 Gb/s |
+| 18 Pro, 18 Pro Max | as the 17 Pro | as the 17 Pro | not documented | USB-C, 10 Gb/s |
+| non-Pro, 13 to 17, Air, 16e, 17e | no | no | RAW Cam from the iPhone 13, freezes reported on base models; CinemaKit lists no models | USB 2 (Lightning before the 15) |
+
+Sources: Apple Support "About Apple ProRes on iPhone" (10 Nov 2026), Final Cut Camera user guide, CineD on RAW Cam (20 Jul 2026), App Store pages, read 3 Dec 2026.
+
+Reading: third-party apps read the sensor themselves, so they get around two of Apple's limits. A non-Pro iPhone has no ProRes at all, yet RAW Cam records raw on it. A Pro needs an SSD for ProRes RAW, yet CinemaKit records MLV to internal storage. The limit then becomes storage. By calculation, MLV lossless at 1080p, 12-bit, 24 fps is about 2.2 GB a minute (37 MB/s): it fits internal storage, and possibly an SSD on a USB 2 port. Open Gate does not. Whether a given model holds the frame rate without dropped frames is not published by any of these apps, and only a test answers it.
 
 ### Beyond Canon: Panasonic and Sony (read 3 Dec 2026)
 
@@ -135,7 +167,7 @@ The RP's real card write speed; whether the R5 and R6 platform folders contain a
 
 ---
 
-State checked on 3 December 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
+State checked on 4 December 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
 
 [Back to the README](README.md) · Companion: [Which camera next?](Which-Camera-Next-2026-11-30.md)
 
