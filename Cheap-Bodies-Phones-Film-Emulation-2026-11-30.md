@@ -130,18 +130,18 @@ Sources: Apple Support "About Apple ProRes on iPhone" (10 Nov 2026), Final Cut C
 
 Reading: third-party apps read the sensor themselves, so they get around two of Apple's limits. A non-Pro iPhone has no ProRes at all, yet RAW Cam records raw on it. A Pro needs an SSD for ProRes RAW, yet CinemaKit records MLV to internal storage. The limit then becomes storage. By calculation, MLV lossless at 1080p, 12-bit, 24 fps is about 2.2 GB a minute (37 MB/s): it fits internal storage, and possibly an SSD on a USB 2 port. Open Gate does not. Whether a given model holds the frame rate without dropped frames is not published by any of these apps, and only a test answers it.
 
-### Beyond Canon: Panasonic, Sony and Sigma (read 3 and 4 Dec 2026)
+### Beyond Canon: Panasonic, Sony and Sigma (read 3 to 5 Dec 2026)
 
 The same kind of card-loaded code now runs on other brands. The Panasonic and Sony work comes from one developer, Andrew Reid (EOSHD); the Sigma fp L mod comes from another, gueipul. Nothing below was tested here.
 
 | Body | What is shown | How it installs | Status |
 |---|---|---|---|
-| Panasonic S9 (Magic Lumix) | full-frame 3K raw downsampled from 6K, 10-bit or 12-bit, lossless compression to SD (24 Nov); 6K XPAN at 48p (19 Nov); full-frame 3K 120p in 10-bit H.265 (1 Dec) | a one-time USB step from a macOS app (macOS 15 or later, Apple Silicon; Windows later), then code loads from the SD card at boot, no firmware update | beta with Patreon supporters; free installer with free features, a one-off USD 25 for the pro features. Early testers report crashes, and the author says a fix for one edge case is coming: code that writes to firmware carries a bricking risk |
-| Panasonic S5 II, GX80, GM5 | the hack boots (S5 II shown in early December; GX80 and GM5 announced 9 to 19 Nov) | same as the S9 | no features released |
+| Panasonic S9 (Magic Lumix) | full-frame 3K raw downsampled from 6K, 10-bit or 12-bit, lossless compression to SD (24 Nov); 6K XPAN at 48p (19 Nov); full-frame 3K 120p in 10-bit H.265 (1 Dec) | a one-time USB step from a macOS app (macOS 15 or later, Apple Silicon; Windows later), then code loads from the SD card at boot, no firmware update | features **demonstrated** by the author only; none released yet. The installer is with Patreon testers, and the crash they reported (a game port that stops when audio levels are displayed) is understood, with a fix coming (3 Dec). First S9 camera features **announced** for 6 Dec (5 Dec). Free installer with free features, a one-off USD 25 for the pro features. The author warns that code that writes to firmware carries a bricking risk |
+| Panasonic S5 II, GX80, GM5 | the hack boots (S5 II shown in early December; GX80 and GM5 announced 9 to 19 Nov) | same as the S9 | no features released; S5 II features **announced** for a week after the S9 (5 Dec) |
 | Sony a1 (Alfa Mod) | the launcher runs (29 Nov) | an app installs a launcher over USB; it survives power cycles, and pulling the battery returns the camera to stock | no features yet; a7 IV, a7 III, a7S II and RX10 IV announced next |
 | Sigma fp L (TIPSYTIGER FPL CineMod v3.0) | Open Gate 3:2 at 3152x2110, full sensor width and height, 10 or 12-bit CinemaDNG at 24 to 29.97p; 1:1 2K, 4:3 2.8K and 6:5 2.5K up to 50p; live view, playback and HDMI at the real aspect instead of 16:9 (release of 1 Dec 2026) | two files on the SD card (`AutoRun.txt`, `FPX.BIN`); the patch lives in RAM, nothing is flashed, and the camera returns to stock when powered off | **demonstrated** on the author's camera; firmware 3.02 only, not the standard fp; MIT licence. The author gives about 300 MB/s as the sustained limit to an SSD, and about 244 MB/s for Open Gate 12-bit 24p; above that limit (12-bit 48/50p in 4:3 and 6:5) the camera stops the take after a few seconds |
 
-Sources: EOSHD, "Mighty Panasonic S9 gets full frame 48fps in XPAN 6K mode with Magic Lumix hack" (19 Nov 2026, updated 24 Nov); EOSHD forum topics "Magic Lumix - Panasonic S9 and GX80 officially hacked", "Canon and Sony hacks - progress update" (28 Nov 2026) and "Sony a1 hack - Alfa Mod - it's working!" (29 Nov 2026), all read 3 Dec 2026. Sigma fp L: https://github.com/gueipul/sigma-fp-l-opengate-cinemod, release v3.0 (1 Dec 2026), README and CHANGELOG read 4 Dec 2026, and the EOSHD forum topic "SIGMA fp L Open Gate 3:2, 4:3, 1:1 & 6:5 CinemaDNG Mod (TIPSYTIGER FPL CineMod v3.0)" (2 Dec 2026).
+Sources: EOSHD, "Mighty Panasonic S9 gets full frame 48fps in XPAN 6K mode with Magic Lumix hack" (19 Nov 2026, updated 24 Nov); EOSHD forum topics "Magic Lumix - Panasonic S9 and GX80 officially hacked" (pages 16 and 17 read again 5 Dec 2026), "Canon and Sony hacks - progress update" (28 Nov 2026) and "Sony a1 hack - Alfa Mod - it's working!" (29 Nov 2026), all read 3 Dec 2026. Sigma fp L: https://github.com/gueipul/sigma-fp-l-opengate-cinemod, release v3.0 (1 Dec 2026), README and CHANGELOG read 4 Dec 2026, and the EOSHD forum topic "SIGMA fp L Open Gate 3:2, 4:3, 1:1 & 6:5 CinemaDNG Mod (TIPSYTIGER FPL CineMod v3.0)" (2 Dec 2026).
 
 Reading: for this repository, the point is the install method. Loading code from the card with no modified firmware is what made Magic Lantern safe to try on a 5D Mark III, and it now reaches DIGIC X Canons, Panasonic, Sony and the Sigma fp L. The fp L is the only body here whose files already fit the chain of this repository: it writes CinemaDNG, which its author reports clean in DaVinci Resolve. The S9 raw format and its path into Resolve are not documented yet.
 
@@ -171,7 +171,7 @@ The RP's real card write speed; whether the R5 and R6 platform folders contain a
 
 ---
 
-State checked on 4 December 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
+State checked on 5 December 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
 
 [Back to the README](README.md) · Companion: [Which camera next?](Which-Camera-Next-2026-11-30.md)
 
