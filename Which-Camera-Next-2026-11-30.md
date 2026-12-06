@@ -12,6 +12,50 @@ On 30 Nov 2026 at 00:51 (forum time), forum member mynamesriz posted in the "Can
 
 Compared with a 5D3 in 5.7K 1x3, the EOS R gives up field of view: its 4K modes read a 1.7x crop window, so a 35 mm lens frames like a 60 mm, while the 5D3 1x3 mode covers the full sensor width. In exchange the EOS R reads 4K pixel for pixel (no desqueeze), keeps dual pixel AF while recording and has a usable live view. The extended 4K modes run only at 23.98p in 10-bit lossless with overlays off; pre-record clips have no audio; many clips lose one to three frames at the start; lossless clips must go through the fork's converter before MLV App can read them.
 
+## What the Magic Lantern Discord adds (24 Nov to 6 Dec 2026)
+
+Most of the development talk has moved from the forum to the project's Discord server (the forum moderators say so themselves, 4 and 5 Dec 2026). I read every message posted there between 24 Nov and 6 Dec 2026 (about 3,900 across all public channels and the per-camera threads that show up in search), plus every message mentioning the M50 since the server opened (about 2,300). Discord messages are not linkable without an account, so each claim below names its author and date. Everything here is one person on one camera unless said otherwise.
+
+![Raw data rates reported between 24 Nov and 6 Dec 2026, against the UHS-I SD ceiling](schemas/11-raw-data-rates-dec-2026.svg)
+
+### Canon EOS M50 and M50 Mark II
+
+Not covered here before. The M50 is the cheapest DIGIC 8 body (EUR 194 to 344 used at MPB France on 6 Dec 2026, https://www.mpb.com/fr-fr/produit/canon-eos-m50), with the same sensor generation and the same CRX hardware encoder as the EOS R.
+
+- **Official state.** The official tree has an `M50.110` platform (firmware 1.1.0): menus, overlays, ROM backup, no raw, no build on the download page. The official FAQ still lists the M50, M50 Mark II, M6 Mark II and M200 as "not ported by ML team yet" (https://wiki.magiclantern.fm/faq). The lead developer's next DIGIC 8 target is the M6 Mark II (EDMAC copy working on it, Discord, 1 Dec 2026), not the M50.
+- **Raw in a personal branch.** Bilal Fakhouri's branch `M50_rawvideo` added mlv_lite raw on the M50 (31 Aug 2025), then 10 and 12-bit (10 Aug 2026), then a repeated-frame fix (27 Aug 2026): https://github.com/bilalfakhouri/magiclantern_simplified/commits/M50_rawvideo. The 10/12-bit method found there now serves every DIGIC 8 body (forum topic 27436). No build is published, and the lead developer asks people not to build random branches (forum topic 23296, 15 Aug 2026).
+- **Canon's CRX encoder, driven from Magic Lantern.** On 26 Nov 2026 actually_i_fly encoded a frame through the M50's hardware CRX encoder from Magic Lantern code. His numbers: the M50's SD interface tops out at about 84 MB/s whatever the card; 1080p 24 fps 14-bit uncompressed weighs about 87 MB/s and does not record for long; through CRX lossless the same stream drops to about 35 MB/s, at 2 to 3 ms per frame. The encoder is new hardware, absent from the original EOS M, and does not use EDMAC. He has a private reference book of the M50 internals and has not published code.
+- **4K on the M50.** Adlerkampf reports 4K 24 fps 12-bit recording through CRX at 10 to 20 ms per frame, C-RAW 50 to 80 percent smaller than lossless, and SD writes of about 140 MB/s by clocking the card interface about 40 percent above the UHS-I specification, with a stated risk of corrupting the card (Discord, 27 Nov 2026). The repository he linked that day, github.com/Adlerkampf/MagicLanternM50, returned "not found" on 6 Dec 2026. Nothing installable.
+- **M50 Mark II.** Same sensor, minor board redesign, different firmware (W. Schulz, Discord, 28 Nov 2026); M50 code does not run on it (official issue #228, 26 Sep 2025). Marc Zipper is trying to get dual pixel AF in 4K through Canon Basic scripts and temporary memory patches; on 29 Nov 2026 the AF mode switched but focus did not work. Speculative.
+
+| | EOS M | EOS M50 | EOS M50 Mark II | EOS R | 5D Mark III |
+|---|---|---|---|---|---|
+| Processor | DIGIC 5 | DIGIC 8 | DIGIC 8 | DIGIC 8 | DIGIC 5+ |
+| Sensor | APS-C 18 MP | APS-C 24 MP | APS-C 24 MP | full frame 30 MP | full frame 22 MP |
+| Card | SD | SD UHS-I | SD UHS-I | SD UHS-II | CF + SD |
+| Card ceiling for raw | about 40 MB/s, more with SD overclocking (not re-checked) | about 84 MB/s (measured, see above) | not measured | 150 to 180 MiB/s (fork author) | about 80 MB/s SD, more on CF |
+| Magic Lantern raw | official, mature (crop modes) | personal branch and bench work, nothing installable | none | public fork | official, mature |
+| Used, MPB France | not re-checked | EUR 194 to 344 (6 Dec) | EUR 329 to 429 (6 Dec) | EUR 659 to 769 (30 Nov) | EUR 264 to 524 (30 Nov) |
+
+My reading: the M50 is the body where cheap DIGIC 8 raw could appear first, because three people work on it and CRX solves its card bottleneck at 1080p. Today there is nothing to install, so it is not a purchase for raw. Avoid the Mark II for Magic Lantern. Chance of a public M50 raw build within twelve months: 30 percent (personal estimate).
+
+### Other bodies
+
+- **80D.** alesi6643 reports 14-bit lossless through Canon's encoder at 2000x1082, 48 to 63 MB/s depending on ISO, and 2096x1130 at about 58 MB/s, plus a 5x crop at 4192x1168 (Discord, 4 Dec 2026). He shares no build, and the lead developer will set aside DIGIC 6 raw code until his own fix for all DIGIC 6 bodies lands (same day). Announced.
+- **7D Mark II.** NAVY spreads compression across the body's two DIGIC 6 chips and plays back 5K raw in camera at 24 to 26 fps (Discord, 30 Nov and 1 Dec 2026). heder measures an 8 MB copy at about 380 MB/s through the second chip, against about 200 MB/s on the main one (forum, 4 Dec 2026). Announced.
+- **EOS R6.** A downloadable unofficial build, unrelated to raw: open gate 4096x2736 (3:2) or 3840x2880 (4:3) in HEVC 10-bit 4:2:2 with Canon Log, true 24.00p, anamorphic desqueeze, shutter angle (https://github.com/simoneluconi/magiclantern-eosr, GPL-2.0, release v0.2.17, 6 Dec 2026, firmware 1.9.0). Demonstrated by its author.
+- **EOS R8.** Bilal Fakhouri waits for a UHS-II card before pushing code, wants sound and a reliable CRX decoder first, and measures about 220 MB/s of uncompressed raw writes (Discord, 30 Nov and 6 Dec 2026). There is still no public way to enable Magic Lantern on DIGIC X second-generation bodies (R8, R6 Mark II).
+- **5D Mark III.** Crop Mor3 (ozcancelik): a tester on firmware 1.1.3 reports that the 1x1 modes record but the 1x3 modes crash shortly after start-up (forum, 5 Dec 2026). Lead developer: the 5D3 writes "a little more than 80" MB/s to SD when configured correctly (Discord, 4 Dec 2026).
+- **5D Mark IV.** Two owners work on it with language models, one on the 4K crop (Discord, 24 Nov 2026), one asking for a boot-flag tool (forum, 4 Dec 2026). Nothing recorded.
+
+### Infrastructure and cards
+
+The lead developer moved lossless (LJ92) compression into the core and reworks EDMAC "so I can add in Digic 8 support" (Discord, 26 Nov 2026; branch `edmac_cleanup`). On 3 Dec 2026 he found that mlv_lite holds a resource lock longer than needed, a likely cause of hard locks on modern bodies. The qemu emulator now lives in its own repository (https://github.com/reticulatedpines/qemu-eos). Card warning: recent SanDisk 128 GB cards (CID revisions 8.6 and 8.7, made 2025 and 2026) stop the 6D and 70D from starting when the Magic Lantern boot flag is set; the bootloader waits forever for the card (forum and Discord, 5 and 6 Dec 2026). Older cards and other brands are not affected so far.
+
+### What the Discord changes in this page
+
+The forum gave announcements; the Discord gives numbers, and they are mostly card numbers. On every UHS-I body (M50, 80D, 6D Mark II, 200D) raw width is set by the SD ceiling of 60 to 85 MB/s, and the bodies that get past it do so through Canon's own encoders (CRX on DIGIC 8, the CR2 encoder on DIGIC 6 and 7), not through faster cards. That makes the 5D3 on CF still the widest cheap full-frame raw, and the EOS R and R8, with UHS-II slots and CRX, the only Canon bodies where raw wider than 4K is a real prospect.
+
 ## Status and price per body (used, 30 Nov 2026)
 
 | Body | MPB France used range | Magic Lantern status | Max raw shown | Status |
@@ -20,10 +64,12 @@ Compared with a 5D3 in 5.7K 1x3, the EOS R gives up field of view: its 4K modes 
 | EOS R | EUR 659 to 769 | public fork, one tester | 4320x2430 lossless 10-bit 23.98p (1.7x crop); in the source after the `eosr-v5.26` build, 3840x2560 open gate at 23.98p and 2304x786 lossless at 119.88 fps | demonstrated |
 | EOS RP | EUR 374 to 494 | nothing installable; RP MMU work in PR #329 (21 Nov 2026) | none | speculative |
 | EOS R8 | EUR 1,019 to 1,099 (33 units, page copy of 29 Nov) | prototype; no public way to enable it | 2008x664 shown on video (6 Nov 2026); code reads 6192x3496 1:1 in 4K UHD mode (13 Nov 2026) | announced |
-| 6D Mark II | EUR 394 to 639 | raw module in the official dev tree; reported stable on Discord (29 Nov 2026); no release date | not verified | announced |
-| 7D Mark II | EUR 319 to 569 | raw working on the lead developer's bench, unreleased; CF benchmark above 200 MB/s | not verified | announced |
+| 6D Mark II | EUR 394 to 639 | official build boots and shows the menu only; a community build adds raw video (charlie-schomp, v137, 28 Nov 2026, downloadable zip, firmware 1.1.1, tested on one camera) | 2048x856 12-bit lossless at 59.94p, about 58 MB/s; 1:1 crop up to 3072 wide (author's README) | demonstrated, one camera |
+| 7D Mark II | EUR 319 to 569 | raw working on the lead developer's bench, unreleased; a community developer compresses frames on the second DIGIC 6 (Discord, 30 Nov 2026) | 4096x2200 12-bit lossless, a test passed on one body, not a recording (Discord, 30 Nov 2026) | announced |
 | 5D Mark IV | EUR 489 to 919 | UI port only, unstable | none | speculative |
-| 200D | EUR 264 to 369 | official, raw works but quirky, SD about 60 MB/s | not verified | demonstrated, fragile |
+| 200D | EUR 264 to 369 | official, raw works but quirky, SD about 60 MB/s; lead developer: no new build in 2026, a release in 2027 (Discord, 1 Dec 2026) | not verified | demonstrated, fragile |
+| EOS M50 | EUR 194 to 344 (MPB France, 6 Dec 2026) | official tree: menus only, no raw; raw in a developer's personal branch; Canon's CRX encoder driven by a community developer (see below) | 1080p 14-bit through CRX, one frame (26 Nov 2026) | announced |
+| EOS M50 Mark II | EUR 329 to 429 (MPB France, 6 Dec 2026) | no port; different firmware from the M50 | none | speculative |
 | Blackmagic Pocket 6K EF | EUR 774 to 1,039 | native BRAW | 6144x3456 | native |
 | Sigma fp | EUR 834 to 1,119 | native CinemaDNG | full frame (resolutions not re-checked) | native |
 
@@ -34,7 +80,7 @@ Price sources, all read on 30 Nov 2026: MPB France product pages (https://www.mp
 1. **Raw on a modern body today: EOS R (EUR 659 to 769).** 4K lossless raw at a 1.7x crop, audio, dual pixel AF while recording, EF lenses through an adapter. Risks: one tester, an unofficial fork, rare crashes documented by the author, no 1x3 mode, no full-width 4K, no free FPS override (high frame rate raw only through Canon's 100 and 119.88 fps mode, with dropped frames, and not yet in a downloadable build). Verdict: a good companion to a 5D3, not a replacement.
 2. **A feature film in raw without depending on a fork: keep the 5D3 and add a Pocket 6K EF (EUR 774 to 1,039).** Native 6K BRAW, EF mount, no hacking. Super 35 rather than full frame. Verdict: the honest benchmark; for a shoot that must not fail, native raw at the same price beats any experimental body.
 3. **The biggest bet: EOS R8 (EUR 1,019 to 1,099).** Nothing installable yet. The code already reads the sensor 1:1 at 6192 px wide in 4K UHD mode, which would make it the first true successor to the 5D3 if a public way to enable Magic Lantern appears. Canon signs its firmware updates, and any boot method can be closed by an update. Verdict: buy it only if you would use an R8 without Magic Lantern.
-4. **Cheapest full frame with official raw coming: 6D Mark II (EUR 394 to 639).** Single UHS-I SD slot, no 4K in stock firmware, real raw figures unpublished. Verdict: likely below the 5D3 for raw. Not a priority.
+4. **Cheapest full frame with raw today: 6D Mark II (EUR 394 to 639).** Correction (6 Dec 2026): an earlier version said its raw figures were unpublished. A community build now records 2048x856 12-bit lossless at 59.94p at about 58 MB/s, tested by its author on one camera (https://github.com/charlie-schomp/ML-Canon6DmkII, v137, 28 Nov 2026). Single UHS-I SD slot, no 4K in stock firmware, nothing wider than 2048 outside the 1:1 crop. Verdict: still below the 5D3 for raw width, now usable for a 2K film on a budget.
 5. **A cheap, rugged B camera: 7D Mark II (EUR 319 to 569).** Fastest card writes in the Magic Lantern family and the full module set in the dev tree, raw not yet released, APS-C. Verdict: worth it once the release ships, not before.
 
 ## Biggest possible unlocks (speculative where marked)
@@ -45,7 +91,7 @@ Price sources, all read on 30 Nov 2026: MPB France product pages (https://www.mp
 | 2 | EOS R | 4K lossless raw | public fork and test notes (29 to 30 Nov 2026) | 60% for a fork stable across bodies; 15% for wider than the 1.7x crop |
 | 3 | EOS M6 Mark II | APS-C 32 MP raw on DIGIC 8 | official status update, 26 Oct 2026: "almost, but not quite, works for raw video"; MLV App now identifies the body and carries its colour matrices (commit "Canon EOS M6 Mark II added", 3 Dec 2026, demonstrated in the code, not yet in a release: the latest is 1.16); menu work continues in the main repository (issue #336, 3 Dec 2026, sub-menus open with the Info key) | 35% |
 | 4 | 7D Mark II | 14-bit raw with crop modes on CF above 200 MB/s | official dev tree module list; forum, 26 Oct 2026 | 50% |
-| 5 | 6D Mark II | first official full-frame raw on DIGIC 7 | forum, 27 and 29 Nov 2026 (Discord report, unverified) | 70% |
+| 5 | 6D Mark II | full-frame raw on DIGIC 7 | community build v137 records 2K lossless (28 Nov 2026); official build menus only | 70% for an official build; the community build is already installable |
 | 6 | 5D Mark IV | 4K full-frame raw | none for raw; UI port in progress | 10% |
 
 Sources for the EOS M6 Mark II row, read 3 Dec 2026: https://github.com/ilia3101/MLV-App/commit/84acdbe075 (file `src/mlv/camid/camera_id.c`) and https://github.com/reticulatedpines/magiclantern_simplified/issues/336.
@@ -103,7 +149,7 @@ The EOS R at about EUR 700: Magic Lantern raw today, full-frame stills, dual pix
 
 ## Not verified
 
-Real raw resolution, frame rate and card speed on the 6D Mark II and 7D Mark II; in-camera card speed on the R8; the boot method used for the R8 demonstration; eBay prices; R5 recording heat in real conditions; clean HDMI on the RP; EOS Webcam Utility support for the R and RP. Manufacturer specs in the second pass come from Canon Europe and Blackmagic Design pages read the same night.
+Raw recording on the 7D Mark II outside one developer's bench; the 6D Mark II figures (author's README, not tested by me); raw resolution and card speed on the M50 in a recording; in-camera card speed on the R8; the boot method used for the R8 demonstration; eBay prices; R5 recording heat in real conditions; clean HDMI on the RP; EOS Webcam Utility support for the R and RP. Manufacturer specs in the second pass come from Canon Europe and Blackmagic Design pages read the same night.
 
 ---
 

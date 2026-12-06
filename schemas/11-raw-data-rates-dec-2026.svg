@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="title desc">
+<title id="title">Raw video data rates reported 24 Nov to 6 Dec 2026, against the UHS-I SD ceiling</title>
+<desc id="desc">Horizontal bars in MB per second. EOS M50 1080p 14-bit uncompressed about 87, the same frame through Canon CRX about 35; 80D 2000x1082 14-bit lossless up to 63; 6D Mark II 2048x856 12-bit lossless at 59.94p about 58; 7D Mark II 4096x2200 12-bit lossless would need about 195; EOS R8 uncompressed on UHS-II about 220. A dashed line marks the UHS-I ceiling measured on the M50, about 84 MB per second.</desc>
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px}.h1{font-size:22px;font-weight:600}.h2{font-size:16px;font-weight:600}.b{font-weight:600}.s15{font-size:15px}.t{fill:#1f2328}.mu{fill:#59636e}.raw{fill:#c2410c}.px{fill:#0969da}.bx{fill:none;stroke:#6e7781;stroke-width:1.5}.bxr{fill:#c2410c;fill-opacity:.08;stroke:#c2410c;stroke-width:1.75}.bxp{fill:#0969da;fill-opacity:.08;stroke:#0969da;stroke-width:1.75}.bxd{fill:none;stroke:#6e7781;stroke-width:1.5;stroke-dasharray:6 4}.ln{fill:none;stroke:#6e7781;stroke-width:1.5}.lnr{fill:none;stroke:#c2410c;stroke-width:2}.lnp{fill:none;stroke:#0969da;stroke-width:2}.lnd{fill:none;stroke:#6e7781;stroke-width:1.5;stroke-dasharray:5 4}.gr{fill:none;stroke:#d0d7de;stroke-width:1}.fr{fill:#c2410c;fill-opacity:.22;stroke:#c2410c;stroke-width:1.5}.frs{fill:#c2410c}.frl{fill:#c2410c;fill-opacity:.45}.fn{fill:#6e7781}.fp{fill:#0969da}.ah{fill:#6e7781}.ahr{fill:#c2410c}.ahp{fill:#0969da}@media (prefers-color-scheme: dark){.t{fill:#e6edf3}.mu{fill:#9198a1}.raw{fill:#ff8a4c}.px{fill:#58a6ff}.bx{fill:none;stroke:#8b949e;stroke-width:1.5}.bxr{fill:#ff8a4c;fill-opacity:.08;stroke:#ff8a4c;stroke-width:1.75}.bxp{fill:#58a6ff;fill-opacity:.08;stroke:#58a6ff;stroke-width:1.75}.bxd{fill:none;stroke:#8b949e;stroke-width:1.5;stroke-dasharray:6 4}.ln{fill:none;stroke:#8b949e;stroke-width:1.5}.lnr{fill:none;stroke:#ff8a4c;stroke-width:2}.lnp{fill:none;stroke:#58a6ff;stroke-width:2}.lnd{fill:none;stroke:#8b949e;stroke-width:1.5;stroke-dasharray:5 4}.gr{fill:none;stroke:#3d444d;stroke-width:1}.fr{fill:#ff8a4c;fill-opacity:.22;stroke:#ff8a4c;stroke-width:1.5}.frs{fill:#ff8a4c}.frl{fill:#ff8a4c;fill-opacity:.45}.fn{fill:#8b949e}.fp{fill:#58a6ff}.ah{fill:#8b949e}.ahr{fill:#ff8a4c}.ahp{fill:#58a6ff}}</style>
+<text x="16" y="34" class="t h1" text-anchor="start">Raw data rate against the card: what the last two weeks reported</text>
+<text x="16" y="58" class="mu" text-anchor="start">MB/s, as stated by each developer or README; one camera each, not verified by me. Dashed: UHS-I SD ceiling measured on the M50.</text>
+<rect x="16" y="76" width="16" height="12" class="frs"/><text x="38" y="87" class="mu">recorded in a public build or by its author</text>
+<rect x="380" y="76" width="16" height="12" class="frl"/><text x="402" y="87" class="mu">bench result, no public build</text>
+<rect x="660" y="76" width="16" height="12" class="fn"/><text x="682" y="87" class="mu">what the frame weighs without compression</text>
+<line x1="330.0" y1="110" x2="330.0" y2="560" class="gr"/><text x="330.0" y="580" class="mu" text-anchor="middle">0</text>
+<line x1="492.5" y1="110" x2="492.5" y2="560" class="gr"/><text x="492.5" y="580" class="mu" text-anchor="middle">50</text>
+<line x1="655.0" y1="110" x2="655.0" y2="560" class="gr"/><text x="655.0" y="580" class="mu" text-anchor="middle">100</text>
+<line x1="817.5" y1="110" x2="817.5" y2="560" class="gr"/><text x="817.5" y="580" class="mu" text-anchor="middle">150</text>
+<line x1="980.0" y1="110" x2="980.0" y2="560" class="gr"/><text x="980.0" y="580" class="mu" text-anchor="middle">200</text>
+<text x="16" y="134" class="t b">EOS M50</text>
+<text x="16" y="152" class="mu">1080p 24 fps 14-bit, uncompressed</text>
+<rect x="330" y="118" width="282.8" height="22" class="fn"/>
+<text x="620.8" y="134" class="t b" text-anchor="start">about 87</text>
+<text x="330" y="158" class="mu" style="font-size:12px">Discord, actually_i_fly, 26 Nov</text>
+<text x="16" y="206" class="t b">EOS M50</text>
+<text x="16" y="224" class="mu">same frame through Canon's CRX encoder</text>
+<rect x="330" y="190" width="113.8" height="22" class="frl"/>
+<text x="451.8" y="206" class="t b" text-anchor="start">about 35</text>
+<text x="330" y="230" class="mu" style="font-size:12px">Discord, actually_i_fly, 26 Nov</text>
+<text x="16" y="278" class="t b">80D</text>
+<text x="16" y="296" class="mu">2000x1082 14-bit lossless, 23.976p</text>
+<rect x="330" y="262" width="204.8" height="22" class="frl"/>
+<text x="542.8" y="278" class="t b" text-anchor="start">about 63</text>
+<text x="330" y="302" class="mu" style="font-size:12px">Discord, alesi6643, 4 Dec (no build)</text>
+<text x="16" y="350" class="t b">6D Mark II</text>
+<text x="16" y="368" class="mu">2048x856 12-bit lossless, 59.94p</text>
+<rect x="330" y="334" width="188.5" height="22" class="frs"/>
+<text x="526.5" y="350" class="t b" text-anchor="start">about 58</text>
+<text x="330" y="374" class="mu" style="font-size:12px">charlie-schomp README, v137</text>
+<text x="16" y="422" class="t b">7D Mark II</text>
+<text x="16" y="440" class="mu">4096x2200 12-bit lossless, needed</text>
+<rect x="330" y="406" width="633.8" height="22" class="frl"/>
+<text x="971.8" y="422" class="t b" text-anchor="start">about 195</text>
+<text x="330" y="446" class="mu" style="font-size:12px">Discord, NAVY and W. Schulz, 30 Nov</text>
+<text x="16" y="494" class="t b">EOS R8</text>
+<text x="16" y="512" class="mu">uncompressed raw on UHS-II</text>
+<rect x="330" y="478" width="715.0" height="22" class="frl"/>
+<text x="1037.0" y="494" class="t b" text-anchor="end">about 220</text>
+<text x="330" y="518" class="mu" style="font-size:12px">Discord, Bilal Fakhouri, 6 Dec</text>
+<line x1="603.0" y1="104" x2="603.0" y2="560" class="lnr" stroke-dasharray="6 4"/>
+<text x="609.0" y="600" class="raw" text-anchor="start">UHS-I ceiling about 84 MB/s (M50, measured)</text>
+<text x="1184" y="620" class="mu" text-anchor="end" style="font-size:12px">Sources: Magic Lantern Discord and github.com/charlie-schomp/ML-Canon6DmkII, read 6 Dec 2026</text>
+</svg>
