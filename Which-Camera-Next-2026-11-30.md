@@ -8,7 +8,7 @@ This section is a standalone summary for readers who shoot raw on a Canon 5D Mar
 
 ## What changed this week
 
-On 30 Nov 2026 at 00:51 (forum time), forum member mynamesriz posted in the "Canon EOS R / RP" thread (https://www.magiclantern.fm/forum/index.php?topic=22770.msg249196) a public fork that records raw video on the EOS R, the first usable raw video on a DIGIC 8 body: https://github.com/rizmarino/magiclantern-eosr (GPL-2.0, pre-release `eosr-v5.26`, firmware 1.8.0). Tested on one body with two cards. It records MLV 10/12/14-bit with audio and pre-record, and lossless raw up to 4K through Canon's own CRX encoder (clips need a PC converter before MLV App). Tested clean: 4104x2168 lossless 10-bit 23.98p, 3840x2160 10-bit up to 29.97p, extended 4K readouts up to 4320x2430 at 23.98p, and a full-sensor-width 2256x1268 mode up to 14-bit 29.97p. Not available: dual ISO, FPS override, full-sensor-width 4K (the 4K modes stay at the ~1.7x crop). The author keeps it as a separate fork outside the official project and asks that its bugs be reported to him, not to the core developers.
+On 30 Nov 2026 at 00:51 (forum time), forum member mynamesriz posted in the "Canon EOS R / RP" thread (https://www.magiclantern.fm/forum/index.php?topic=22770.msg249196) a public fork that records raw video on the EOS R, the first usable raw video on a DIGIC 8 body: https://github.com/rizmarino/magiclantern-eosr (GPL-2.0, pre-release `eosr-v5.26`, firmware 1.8.0). Tested on one body with two cards. It records MLV 10/12/14-bit with audio and pre-record, and lossless raw up to 4K through Canon's own CRX encoder (clips need a PC converter before MLV App). Tested clean: 4104x2168 lossless 10-bit 23.98p, 3840x2160 10-bit up to 29.97p, extended 4K readouts up to 4320x2430 at 23.98p, and a full-sensor-width 2256x1268 mode up to 14-bit 29.97p. The author has kept working in the open since. The fork's documentation on branch `main` (commit 1d6b89b, 5 Dec 2026, read 6 Dec 2026) lists as camera-verified on his body, so **demonstrated** on one camera: an open gate 3840x2560 (3:2) mode and a 4320x2168 wide mode, both lossless 10-bit at 23.98p; a rear-screen view that shows the whole 3:2 or wide frame instead of a 16:9 crop of it; and lossless raw at Canon's own 100 and 119.88 fps, at 2304x786 with Canon's row skipping, or taller at 2304x1106 (about 89 fps) and 2304x1290 (about 78 fps). High frame rate clips lose frames once the buffer fills: the author's tests keep 99 percent of frames at 100 fps and 75 to 96 percent at 119.88 fps on clips of 8 to 13 s. These features exist in the source only: the latest downloadable build is still `eosr-v5.26` (29 Nov 2026), so trying them means building the fork yourself. Not available: dual ISO, a free FPS override, full-sensor-width 4K (every 4K mode stays at the ~1.7x crop). The author keeps it as a separate fork outside the official project and asks that its bugs be reported to him, not to the core developers.
 
 Compared with a 5D3 in 5.7K 1x3, the EOS R gives up field of view: its 4K modes read a 1.7x crop window, so a 35 mm lens frames like a 60 mm, while the 5D3 1x3 mode covers the full sensor width. In exchange the EOS R reads 4K pixel for pixel (no desqueeze), keeps dual pixel AF while recording and has a usable live view. The extended 4K modes run only at 23.98p in 10-bit lossless with overlays off; pre-record clips have no audio; many clips lose one to three frames at the start; lossless clips must go through the fork's converter before MLV App can read them.
 
@@ -17,7 +17,7 @@ Compared with a 5D3 in 5.7K 1x3, the EOS R gives up field of view: its 4K modes 
 | Body | MPB France used range | Magic Lantern status | Max raw shown | Status |
 |---|---|---|---|---|
 | 5D Mark III (reference) | EUR 264 to 524 | mature, active work | 5.7K 1x3 anamorphic, 3.5K crop | demonstrated |
-| EOS R | EUR 659 to 769 | public fork, one tester | 4320x2430 lossless 10-bit 23.98p (1.7x crop) | demonstrated |
+| EOS R | EUR 659 to 769 | public fork, one tester | 4320x2430 lossless 10-bit 23.98p (1.7x crop); in the source after the `eosr-v5.26` build, 3840x2560 open gate at 23.98p and 2304x786 lossless at 119.88 fps | demonstrated |
 | EOS RP | EUR 374 to 494 | nothing installable; RP MMU work in PR #329 (21 Nov 2026) | none | speculative |
 | EOS R8 | EUR 1,019 to 1,099 (33 units, page copy of 29 Nov) | prototype; no public way to enable it | 2008x664 shown on video (6 Nov 2026); code reads 6192x3496 1:1 in 4K UHD mode (13 Nov 2026) | announced |
 | 6D Mark II | EUR 394 to 639 | raw module in the official dev tree; reported stable on Discord (29 Nov 2026); no release date | not verified | announced |
@@ -31,7 +31,7 @@ Price sources, all read on 30 Nov 2026: MPB France product pages (https://www.mp
 
 ## Hypotheses, ranked by value for money
 
-1. **Raw on a modern body today: EOS R (EUR 659 to 769).** 4K lossless raw at a 1.7x crop, audio, dual pixel AF while recording, EF lenses through an adapter. Risks: one tester, an unofficial fork, rare crashes documented by the author, no 1x3 mode, no full-width 4K, no FPS override. Verdict: a good companion to a 5D3, not a replacement.
+1. **Raw on a modern body today: EOS R (EUR 659 to 769).** 4K lossless raw at a 1.7x crop, audio, dual pixel AF while recording, EF lenses through an adapter. Risks: one tester, an unofficial fork, rare crashes documented by the author, no 1x3 mode, no full-width 4K, no free FPS override (high frame rate raw only through Canon's 100 and 119.88 fps mode, with dropped frames, and not yet in a downloadable build). Verdict: a good companion to a 5D3, not a replacement.
 2. **A feature film in raw without depending on a fork: keep the 5D3 and add a Pocket 6K EF (EUR 774 to 1,039).** Native 6K BRAW, EF mount, no hacking. Super 35 rather than full frame. Verdict: the honest benchmark; for a shoot that must not fail, native raw at the same price beats any experimental body.
 3. **The biggest bet: EOS R8 (EUR 1,019 to 1,099).** Nothing installable yet. The code already reads the sensor 1:1 at 6192 px wide in 4K UHD mode, which would make it the first true successor to the 5D3 if a public way to enable Magic Lantern appears. Canon signs its firmware updates, and any boot method can be closed by an update. Verdict: buy it only if you would use an R8 without Magic Lantern.
 4. **Cheapest full frame with official raw coming: 6D Mark II (EUR 394 to 639).** Single UHS-I SD slot, no 4K in stock firmware, real raw figures unpublished. Verdict: likely below the 5D3 for raw. Not a priority.
@@ -107,7 +107,7 @@ Real raw resolution, frame rate and card speed on the 6D Mark II and 7D Mark II;
 
 ---
 
-State checked on 4 December 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
+State checked on 6 December 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
 
 [Back to the README](README.md) · Companion: [Cheap raw bodies, phone raw, film emulation](Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md)
 
