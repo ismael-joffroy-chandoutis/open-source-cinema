@@ -16,11 +16,11 @@ Compared with a 5D3 in 5.7K 1x3, the EOS R gives up field of view: its 4K modes 
 
 I went back over the Magic Lantern Discord from its first messages (January 2020) to 6 Dec 2026 with 42 keyword searches, one per body and per key term (5d3, 6d2, 7d2, 80d, 200d, m50, m6ii, digic 8, digic x, crx, uhs-ii, mlv_lite, crop_rec and others), plus the full read of 24 Nov to 6 Dec described below: 19,293 distinct messages. Limit: Discord search does not run two-character terms, so "r8", "rp" or "r6" alone were searched as "eos r8", "eos rp", "eos r6"; messages that name a body only in that short form, or name no body, are missed. This is not a read of every message on the server.
 
-![Used price and raw status, fourteen Canon bodies, 7 Dec 2026](schemas/12-price-vs-raw-status-dec-2026.svg)
+![Used price and raw status, fifteen Canon bodies, 7 Dec 2026](schemas/12-price-vs-raw-status-dec-2026.svg)
 
 What it changes, each point corrected in the sections below:
 
-- **EOS M6 Mark II.** The most advanced DIGIC 8 body in the official tree: the lead developer reports raw recording (1 Dec 2026) and 50 fps raw (4 Dec 2026); velvet_fog recorded 3480x1480 12-bit continuously on a UHS-II card (28 Sep 2026); W. Schulz benchmarks its card interface at about 225 MB/s (21 Sep 2026). Nothing released.
+- **EOS M6 Mark II (EUR 434 to 634 used, 16 bodies, MPB France, read 7 Dec 2026, https://www.mpb.com/fr-fr/produit/canon-eos-m6-ii).** The most advanced DIGIC 8 body in the official tree: the lead developer reports raw recording (1 Dec 2026) and 50 fps raw (4 Dec 2026); velvet_fog recorded 3480x1480 12-bit continuously on a UHS-II card (28 Sep 2026); W. Schulz benchmarks its card interface at about 225 MB/s (21 Sep 2026). Nothing released.
 - **7D Mark II.** Raw is recorded, not only announced: 1832x1032 14-bit at 23.976 fps and 3616x1312 10-bit in 5x (NAVY, 4 and 8 Nov 2026). Still no build.
 - **5D Mark III.** About 145 MB/s with CF and SD written together, about 80 MB/s on SD alone (W. Schulz, since January 2024). No other body under EUR 500 records more today.
 - **200D.** SD about 80 MB/s and 1920x818 14-bit for 15 minutes, on the official build; 1x3 readout (horizontal binning, line skipping), which W. Schulz says does not match the 5D3's 3x3 binning (21 Nov 2026).
