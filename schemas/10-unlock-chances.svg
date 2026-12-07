@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-labelledby="title desc">
 <title id="title">Chance of an installable raw build within 12 months, six Canon bodies</title>
-<desc id="desc">Estimates from this article, not measurements: 6D Mark II 70 percent, EOS R 60, 7D Mark II 50, EOS M6 Mark II 35, EOS R8 25 for a public build, 5D Mark IV 10.</desc>
+<desc id="desc">Estimates from this article, not measurements: 6D Mark II 70 percent, EOS R 60, 7D Mark II 50, EOS M6 Mark II 50 (raised from 35 on 7 Dec 2026), EOS R8 25 for a public build, 5D Mark IV 10.</desc>
 <style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px}.h1{font-size:22px;font-weight:600}.h2{font-size:16px;font-weight:600}.b{font-weight:600}.s15{font-size:15px}.t{fill:#1f2328}.mu{fill:#59636e}.raw{fill:#c2410c}.px{fill:#0969da}.bx{fill:none;stroke:#6e7781;stroke-width:1.5}.bxr{fill:#c2410c;fill-opacity:.08;stroke:#c2410c;stroke-width:1.75}.bxp{fill:#0969da;fill-opacity:.08;stroke:#0969da;stroke-width:1.75}.bxd{fill:none;stroke:#6e7781;stroke-width:1.5;stroke-dasharray:6 4}.ln{fill:none;stroke:#6e7781;stroke-width:1.5}.lnr{fill:none;stroke:#c2410c;stroke-width:2}.lnp{fill:none;stroke:#0969da;stroke-width:2}.lnd{fill:none;stroke:#6e7781;stroke-width:1.5;stroke-dasharray:5 4}.gr{fill:none;stroke:#d0d7de;stroke-width:1}.fr{fill:#c2410c;fill-opacity:.22;stroke:#c2410c;stroke-width:1.5}.frs{fill:#c2410c}.frl{fill:#c2410c;fill-opacity:.45}.fn{fill:#6e7781}.fp{fill:#0969da}.ah{fill:#6e7781}.ahr{fill:#c2410c}.ahp{fill:#0969da}@media (prefers-color-scheme: dark){.t{fill:#e6edf3}.mu{fill:#9198a1}.raw{fill:#ff8a4c}.px{fill:#58a6ff}.bx{fill:none;stroke:#8b949e;stroke-width:1.5}.bxr{fill:#ff8a4c;fill-opacity:.08;stroke:#ff8a4c;stroke-width:1.75}.bxp{fill:#58a6ff;fill-opacity:.08;stroke:#58a6ff;stroke-width:1.75}.bxd{fill:none;stroke:#8b949e;stroke-width:1.5;stroke-dasharray:6 4}.ln{fill:none;stroke:#8b949e;stroke-width:1.5}.lnr{fill:none;stroke:#ff8a4c;stroke-width:2}.lnp{fill:none;stroke:#58a6ff;stroke-width:2}.lnd{fill:none;stroke:#8b949e;stroke-width:1.5;stroke-dasharray:5 4}.gr{fill:none;stroke:#3d444d;stroke-width:1}.fr{fill:#ff8a4c;fill-opacity:.22;stroke:#ff8a4c;stroke-width:1.5}.frs{fill:#ff8a4c}.frl{fill:#ff8a4c;fill-opacity:.45}.fn{fill:#8b949e}.fp{fill:#58a6ff}.ah{fill:#8b949e}.ahr{fill:#ff8a4c}.ahp{fill:#58a6ff}}</style>
 <text x="16" y="34" class="t h1">Which unlock is most likely within 12 months</text>
-<text x="16" y="60" class="mu s15">Estimates from the table above, not measurements. Read on 3 Dec 2026.</text>
+<text x="16" y="60" class="mu s15">Estimates from the table above, not measurements. Read on 3 Dec 2026; M6 Mark II revised on 7 Dec 2026.</text>
 <line x1="470" y1="90" x2="470" y2="400" class="gr"/><text x="470" y="420" class="mu" text-anchor="middle">0%</text>
 <line x1="638" y1="90" x2="638" y2="400" class="gr"/><text x="638" y="420" class="mu" text-anchor="middle">25%</text>
 <line x1="805" y1="90" x2="805" y2="400" class="gr"/><text x="805" y="420" class="mu" text-anchor="middle">50%</text>
@@ -19,8 +19,8 @@
 <line x1="470" y1="210" x2="805" y2="210" class="lnr"/><circle cx="805" cy="210" r="8" class="frs"/>
 <text x="819" y="215" class="t b">50%</text>
 <text x="16" y="265" class="t b">EOS M6 Mark II</text><text x="150" y="265" class="mu">APS-C 32 MP raw on DIGIC 8</text>
-<line x1="470" y1="260" x2="704" y2="260" class="lnr"/><circle cx="704" cy="260" r="8" class="frs"/>
-<text x="718" y="265" class="t b">35%</text>
+<line x1="470" y1="260" x2="805" y2="260" class="lnr"/><circle cx="805" cy="260" r="8" class="frs"/>
+<text x="819" y="265" class="t b">50%</text>
 <text x="16" y="315" class="t b">EOS R8</text><text x="150" y="315" class="mu">public build of full-sensor 6K raw</text>
 <line x1="470" y1="310" x2="638" y2="310" class="lnr"/><circle cx="638" cy="310" r="8" class="frs"/>
 <text x="652" y="315" class="t b">25%</text>
