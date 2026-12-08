@@ -12,6 +12,48 @@ On 30 Nov 2026 at 00:51 (forum time), forum member mynamesriz posted in the "Can
 
 Compared with a 5D3 in 5.7K 1x3, the EOS R gives up field of view: its 4K modes read a 1.7x crop window, so a 35 mm lens frames like a 60 mm, while the 5D3 1x3 mode covers the full sensor width. In exchange the EOS R reads 4K pixel for pixel (no desqueeze), keeps dual pixel AF while recording and has a usable live view. The extended 4K modes run only at 23.98p in 10-bit lossless with overlays off; pre-record clips have no audio; many clips lose one to three frames at the start; lossless clips must go through the fork's converter before MLV App can read them.
 
+## Canon RF bodies for raw, Log and streaming (read 8 Dec 2026)
+
+A second question came up while ranking successors: for vlog, streaming, photo and most video, does a 5D3 owner need raw at all? Canon's own Canon Log 3 in 10-bit 4:2:2 H.265 writes about 21 MB/s in 4K 25p (170 Mbit/s, IPB) on the R8, R6, R6 Mark II, R7 and R5, against about 145 MB/s for 5D3 raw and 325 MB/s for the R5's 8K raw. Where Magic Lantern still matters on the RF mount is raw on SD cards in bodies that Canon sells without raw.
+
+![Data rate each recording mode needs, against what each card guarantees, 8 Dec 2026](schemas/13-data-rates-and-cards-dec-2026.svg)
+
+| Body | Used, MPB France (date read) | Sensor-shift IS | Canon Log, internal 10-bit | H.265 4K 25p | Raw | Magic Lantern, 8 Dec 2026 | What Magic Lantern could add (speculative) |
+|---|---|---|---|---|---|---|---|
+| R100 | EUR 339 to 379 (7 Dec) | no | no, 8-bit | no | no | the loader does not run autoexec.bin in two dozen builds (charpapa, Discord, 23 Nov) | nothing near-term |
+| R50 | EUR 549 to 604 (7 Dec) | no | no; 10-bit only in HDR PQ | 170 Mbit/s in HDR PQ only | no | no access, "maybe locked" (W. Schulz, 12 Nov) | nothing near-term |
+| R50 V | EUR 534 to 544 (7 Dec) | no | C-Log 3, 4:2:2 | 135 Mbit/s (XF-HEVC S) | no | no ROM dump (27 Nov) | nothing near-term |
+| RP | EUR 434 to 509 (25 Nov) | no | no, 8-bit | no (H.264, 4K 25p) | no | announced: CRX branch (sombree, 15 Nov); DIGIC 8 code expected to carry over (names_are_hard, 3 Dec) | cropped raw, as on the EOS R |
+| EOS R | EUR 589 to 794 (29 Nov) | no | C-Log 1, 8-bit internal (10-bit over HDMI) | no (H.264) | no | **installable fork**: 4K lossless 10-bit at a 1.7x crop (rizmarino) | raw of 3K to 4K compressed on SD (150 to 180 MiB/s, fork author); not the crop, not IS |
+| R10 | EUR 754 to 804 (7 Dec) | no | no; 10-bit only in HDR PQ | 170 Mbit/s in HDR PQ | no | access methods closed by a Canon firmware update (W. Schulz, 19 Oct) | nothing near-term |
+| R6 | EUR 854 to 1,219 (3 Dec) | yes | C-Log 1 and 3, 4:2:2 | 170 Mbit/s | no | **installable unofficial build**: open gate 4096x2736 or 3840x2880 HEVC 10-bit 4:2:2, true 24.00p, desqueeze (simoneluconi, v0.2.17, 6 Dec); raw CRX on a personal build only (forum, 30 Nov) | raw, if the personal build is published |
+| R8 | EUR 999 to 1,099 (3 Dec) | no | C-Log 3, 4:2:2 | 170 Mbit/s | no | 6K 14-bit raw on the bench, about 220 MB/s to SD (Bilal, 8 Nov and 6 Dec); no public way to enable Magic Lantern on DIGIC X second generation | the largest prospect: raw of 2.5K to 4K on SD (SpikeReid's target, 21 Nov), if access goes public |
+| R7 | EUR 1,009 to 1,139 (7 Dec) | yes | C-Log 3, 4:2:2 | 170 Mbit/s | no | "we cannot offer a way to make it happen" (W. Schulz, 27 Nov) | nothing near-term |
+| R6 Mark II | EUR 1,019 to 1,569 (7 Dec) | yes | C-Log 3, 4:2:2 | 170 Mbit/s | 6K over HDMI to an Atomos Ninja V+ (Canon spec) | "a difficult target" (names_are_hard, 17 Nov), no public access | nothing near-term |
+| R5 | EUR 1,379 to 2,049 (7 Dec) | yes | C-Log 1 and 3, 4:2:2 | 170 Mbit/s | 8K 12-bit on CFexpress B, 2,600 Mbit/s | easy access, no second-generation lock (W. Schulz, 30 Nov); a basic build runs for one owner, code not published (1 Dec) | little for raw, already native |
+| R5 C | EUR 1,819 to 2,129 (7 Dec) | no (electronic IS) | C-Log 3 | up to 540 Mbit/s | Cinema RAW Light 12-bit on CFexpress B | open gate asked about, nothing done (27 Nov) | open gate |
+| R6 Mark III, R5 Mark II | EUR 2,529 to 2,609 and 3,389 to 3,699 (7 Dec) | yes | C-Log 3 | not read | 7K (R6 III, CFexpress only) and 8K | no confirmed access method (29 Oct, R5 Mark II) | none needed for raw |
+
+Sources: Log, bit depth, bitrates, card types and IS from the canon.fr specification pages, read 8 Dec 2026 (R6 from Canon UK and Canon North Africa pages, same official text). Magic Lantern status from the Discord history above and the forum. The 1.7x crop of the EOS R and the RP's 4K crop come from Magic Lantern testing, not from Canon.
+
+### Cards: what they cost and what they guarantee
+
+New prices found on 8 Dec 2026 (lowest offer, retailer or comparison site in brackets):
+
+| Card | Write speed announced | 256 GB | 512 GB |
+|---|---|---|---|
+| SanDisk Extreme Pro SD UHS-I, V30 | 140 MB/s | from EUR 72.99 (idealo) | from EUR 155.33 (idealo) |
+| Kingston Canvas React Plus SD UHS-II, V60 | 150 MB/s | from EUR 139.99 (idealo, 3 Dec data) | from EUR 259 (idealo) |
+| SanDisk Extreme Pro SD UHS-II, V90 | 300 MB/s | from EUR 363.99 (idealo) | from EUR 452.99 (idealo) |
+| Angelbird AV Pro SD MK2 UHS-II, V90 | 260 MB/s sustained | EUR 453.68 (TRM) | from EUR 599 (leDénicheur) |
+| SanDisk Extreme Pro CFexpress B | 1,400 MB/s | EUR 369.90 (MN Photo) | from EUR 399.90 (leDénicheur, MN Photo) |
+
+Two points follow. A V30 card (30 MB/s guaranteed) is enough for Canon Log 3 in 4K 25p, a V60 for 4K 50p: these cost three to five times less per gigabyte than V90 or CFexpress. And at equal capacity a fast V90 SD card now costs as much as a CFexpress B card, or more, for a fraction of the speed: Magic Lantern raw on SD does not save money on cards. The saving is elsewhere: a used body at about EUR 1,000 instead of EUR 1,400 to 2,000, and less data to store (raw of 3K to 4K at about 220 MB/s against 325 MB/s for 8K). The V90 class only guarantees 90 MB/s; raw at 145 to 220 MB/s needs a card that sustains more, to be checked on each body.
+
+### EOSHD, 8 Dec 2026
+
+Andrew Reid's EOSHD forum thread on his R8 work ("A little something I've been working on for EOS R8...", https://www.eoshd.com/comments/topic/90641-a-little-something-ive-been-working-on-for-eos-r8/, two pages, read 8 Dec 2026) has no release and no price: his last post there dates from 13 Nov 2026 and the last message (2 Dec 2026) is an owner's feature list. The thread also shows a film emulation app and GPU rendering demos on the R5. His main effort has moved to Panasonic ("Magic Lumix" on the S9 and GX80), and his article of 4 Dec 2026 says that work will be closed source with a paid one-off license (EOSHD news page, https://www.eoshd.com/, read 8 Dec 2026). For the R8 that means two possible routes: Bilal Fakhouri's, open and inside Magic Lantern, and Andrew Reid's, likely paid.
+
 ## The whole Discord history, 2020 to 6 Dec 2026 (read 7 Dec 2026)
 
 I went back over the Magic Lantern Discord from its first messages (January 2020) to 6 Dec 2026 with 42 keyword searches, one per body and per key term (5d3, 6d2, 7d2, 80d, 200d, m50, m6ii, digic 8, digic x, crx, uhs-ii, mlv_lite, crop_rec and others), plus the full read of 24 Nov to 6 Dec described below: 19,293 distinct messages. Limit: Discord search does not run two-character terms, so "r8", "rp" or "r6" alone were searched as "eos r8", "eos rp", "eos r6"; messages that name a body only in that short form, or name no body, are missed. This is not a read of every message on the server.
@@ -167,7 +209,7 @@ Raw recording on the 7D Mark II outside one developer's bench; the 6D Mark II fi
 
 ---
 
-State checked on 6 December 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
+State checked on 8 December 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
 
 [Back to the README](README.md) · Companion: [Cheap raw bodies, phone raw, film emulation](Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md)
 
