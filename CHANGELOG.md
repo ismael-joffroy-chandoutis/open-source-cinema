@@ -1,3 +1,4 @@
 # Changes
 
+- 9 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the Sigma fp L mod was described as returning to stock when the camera is powered off. The fp L power switch is only a warm restart, so the patch could stay in memory and v4.0 froze at the second power-on; v5.0 (8 Dec 2026) writes every change back to stock at power-off.
 - 7 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the Panasonic S9 install was described as a one-time USB step after which code loads from the SD card at boot. According to the author's article of 4 Dec 2026, the code is started over USB, stays in RAM through the on/off switch and is cleared by pulling the battery, after which the USB step is repeated. The reading paragraph also no longer says that Sony bodies run without any firmware change.

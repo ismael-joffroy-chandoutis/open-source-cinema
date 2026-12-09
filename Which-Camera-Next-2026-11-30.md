@@ -127,7 +127,7 @@ The forum gave announcements; the Discord gives numbers, and they are mostly car
 | EOS M50 | EUR 194 to 344 (MPB France, 6 Dec 2026) | official tree: menus only, no raw; raw in a developer's personal branch; Canon's CRX encoder driven by a community developer (see below) | 1080p 14-bit through CRX, one frame (26 Nov 2026) | announced |
 | EOS M50 Mark II | EUR 329 to 429 (MPB France, 6 Dec 2026) | early port by one member (boot and UART logging, 18 Jul 2026); different firmware from the M50 | none | speculative |
 | Blackmagic Pocket 6K EF | EUR 774 to 1,039 | native BRAW | 6144x3456 | native |
-| Sigma fp | EUR 834 to 1,119 | native CinemaDNG | full frame (resolutions not re-checked) | native |
+| Sigma fp | EUR 834 to 1,119 | native CinemaDNG; fpSup, loaded from the SD card on firmware 5.02, adds open gate formats, lossless CinemaDNG and gyroscope data (test builds, see [Cheap raw bodies](Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md)) | with fpSup: 3008x2000 3:2 up to 100 fps (2x2 binning), 3456x2304 and 3840x2560 3:2 up to 29.97p; 12-bit 3008x2000 lossless recorded to a V60 SD card by an owner (EOSHD forum, 21 Nov 2026; author's guides read 9 Dec 2026) | native; open gate demonstrated |
 
 Price sources, all read on 30 Nov 2026: MPB France product pages (https://www.mpb.com/fr-fr/produit/canon-eos-r and the matching pages for each body). Asking prices on Leboncoin the same night: EOS R EUR 650 to 800, EOS RP EUR 420 to 680, EOS R8 EUR 980 to 1,150, 6D Mark II EUR 350 to 700 (https://www.leboncoin.fr/recherche?text=canon%20eos%20r%20boitier%20nu and equivalents).
 
@@ -209,7 +209,7 @@ Raw recording on the 7D Mark II outside one developer's bench; the 6D Mark II fi
 
 ---
 
-State checked on 8 December 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
+State checked on 9 December 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
 
 [Back to the README](README.md) · Companion: [Cheap raw bodies, phone raw, film emulation](Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md)
 
