@@ -29,7 +29,7 @@
 <text x="16" y="378" class="t b" text-anchor="start">EOS R6</text>
 <rect x="578.0" y="362" width="146.6" height="22" class="frs"/>
 <text x="732.6" y="378" class="t" text-anchor="start">EUR 854 to 1,199</text>
-<text x="16" y="396" class="raw" text-anchor="start">5.5K-wide 12-bit CRX, 1 tester, 30 Nov</text>
+<text x="16" y="396" class="raw" text-anchor="start">5.5K-wide 12-bit CRX, public builds, sound since 9 Dec</text>
 <text x="16" y="436" class="t b" text-anchor="start">EOS R8</text>
 <rect x="648.1" y="420" width="34.0" height="22" class="frl"/>
 <text x="690.1" y="436" class="t" text-anchor="start">EUR 1,019 to 1,099</text>
@@ -52,5 +52,5 @@
 <line x1="1150.0" y1="542" x2="1150.0" y2="548" class="ln"/>
 <text x="1150.0" y="566" class="mu" text-anchor="middle">2,200</text>
 <text x="1150" y="586" class="mu" text-anchor="end">EUR, used</text>
-<text x="16" y="614" class="mu" text-anchor="start">Sources: MPB France product pages; Magic Lantern forum and repositories; Bilal Fakhouri; Andrew Reid (EOSHD). Read 26 Nov to 1 Dec 2026.</text>
+<text x="16" y="614" class="mu" text-anchor="start">Sources: MPB France product pages; Magic Lantern forum and repositories; Bilal Fakhouri; Andrew Reid (EOSHD). Read 26 Nov to 11 Dec 2026.</text>
 </svg>
