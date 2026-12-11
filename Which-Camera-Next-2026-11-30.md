@@ -101,7 +101,7 @@ My reading: the M50 is the body where cheap DIGIC 8 raw could appear first, beca
 - **7D Mark II.** NAVY records raw with an experimental build on firmware 1.1.2: 1832x1032 14-bit at 23.976 fps, two 30-second clips (Discord, 4 Nov 2026), then native 5x at 3616x1312 10-bit and 24.00 fps (8 Nov 2026). He also spreads compression across the body's two DIGIC 6 chips and plays back 5K raw in camera at 24 to 26 fps (Discord, 30 Nov and 1 Dec 2026). heder measures an 8 MB copy at about 380 MB/s through the second chip, against about 200 MB/s on the main one (forum, 4 Dec 2026). Demonstrated on one developer's body, unreleased.
 - **EOS R6.** A downloadable unofficial build, unrelated to raw: open gate 4096x2736 (3:2) or 3840x2880 (4:3) in HEVC 10-bit 4:2:2 with Canon Log, true 24.00p, anamorphic desqueeze, shutter angle (https://github.com/simoneluconi/magiclantern-eosr, GPL-2.0, release v0.2.17, 6 Dec 2026, firmware 1.9.0). Demonstrated by its author.
 - **EOS R8.** Bilal Fakhouri published his DIGIC X branch with uncompressed raw on 7 Nov 2026 and waits for a UHS-II card before pushing the CRX code, wants sound and a reliable CRX decoder first, and measures about 220 MB/s of uncompressed raw writes (Discord, 30 Nov and 6 Dec 2026). There is still no public way to enable Magic Lantern on DIGIC X second-generation bodies (R8, R6 Mark II).
-- **5D Mark III.** Crop Mor3 (ozcancelik): a tester on firmware 1.1.3 reports that the 1x1 modes record but the 1x3 modes crash shortly after start-up (forum, 5 Dec 2026). Lead developer: the 5D3 writes "a little more than 80" MB/s to SD when configured correctly (Discord, 4 Dec 2026). With CF and SD written together it records up to about 145 MB/s (W. Schulz, Discord, repeated since 4 Jan 2024).
+- **5D Mark III.** Crop Mor3 (ozcancelik): a tester on firmware 1.1.3 reports that the 1x1 modes record but the 1x3 modes crash shortly after start-up (forum, 5 Dec 2026). Version 0.5.0 (10 Dec 2026, https://github.com/ozcancelik/crop_mor3/releases/tag/v0.5.0, read 11 Dec 2026) fixes a freeze of the 1x3 modes in 25p, without saying whether it is the same fault, and shows the recorded width in live view in the 2.3K, 3.1K and 3.5K modes. Lead developer: the 5D3 writes "a little more than 80" MB/s to SD when configured correctly (Discord, 4 Dec 2026). With CF and SD written together it records up to about 145 MB/s (W. Schulz, Discord, repeated since 4 Jan 2024).
 - **5D Mark IV.** At least five owners posted about porting work in 2026 (Alextricity, corebee, Merlin Pinpin and Thomas J Wilson on Discord, one more on the forum asking for a boot-flag tool on 4 Dec 2026), several with language models; corebee stopped in Sep 2026 after learning the project's policy on such code. Nothing recorded.
 
 ### Infrastructure and cards
@@ -209,7 +209,7 @@ Raw recording on the 7D Mark II outside one developer's bench; the 6D Mark II fi
 
 ---
 
-State checked on 9 December 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
+State checked on 11 December 2026. Text under [CC BY-NC-ND 4.0](LICENSE.md).
 
 [Back to the README](README.md) · Companion: [Cheap raw bodies, phone raw, film emulation](Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md)
 
