@@ -1,5 +1,9 @@
 # Changes
 
+- 16 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: only one of the two EOS R6 raw builds was described as recording sound. LucianParaian's release 1.41 (9 Dec 2026) records sound too.
+- 16 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the Sony part listed the a1 only, as if no Sony body had a working feature. Arcane Lantern's open gate kits have recorded on the a7 IV since 18 Nov 2026 and on other bodies since.
+- 16 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the 3K 120p complaint on the Panasonic S9 was put down to wrong on-screen icons. In the first version the camera could really record a cropped readout, with continuous autofocus set to Mode 2.
+- 16 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the fpSup versions given for the Sigma fp were old ones; the download page offers Res-Custom v0.1.7 and Lossless v0.3.15test.
 - 11 Dec 2026, Which-Camera-Next-2026-11-30.md, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md and schemas 07 and 12: the downloadable EOS R6 build by simoneluconi was described as unrelated to raw, and the R6 raw recorder as a personal build without sound. Since v0.3.0 (9 Dec 2026) that build records Canon RAW (.CRM) with sound, using LucianParaian's recorder.
 - 11 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the Panasonic S9 hack was described as writing nothing to the firmware. The version released on 10 Dec 2026 has two install modes, and its Pro mode does modify the firmware. The 3K 120p mode also reads the sensor with 3x3 binning.
 - 9 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the Sigma fp L mod was described as returning to stock when the camera is powered off. The fp L power switch is only a warm restart, so the patch could stay in memory and v4.0 froze at the second power-on; v5.0 (8 Dec 2026) writes every change back to stock at power-off.
