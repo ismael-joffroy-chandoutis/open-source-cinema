@@ -1,5 +1,7 @@
 # Changes
 
+- 17 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the GH7 tool (5 Dec 2026) was called the first Panasonic tool with public source. S5 Unlocker (releases since November 2026) and NOVA for the GX80 (2 Dec 2026) came before it.
+- 17 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: ARRI LogC3 and internal ProRes on the Panasonic S9 were listed among the modes close to release. On 16 Dec 2026 the author wrote that he will probably not release them, then that he may enable LogC3.
 - 16 Dec 2026, Which-Camera-Next-2026-11-30.md: the 100 and 119.88 fps raw of the EOS R was described as using Canon's row skipping. The fork author's noise test shows that each pixel combines about five sensor pixels, so it is mostly binning. The frame loss given for this mode was measured with Canon's own clip recording at the same time.
 - 16 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: only one of the two EOS R6 raw builds was described as recording sound. LucianParaian's release 1.41 (9 Dec 2026) records sound too.
 - 16 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the Sony part listed the a1 only, as if no Sony body had a working feature. Arcane Lantern's open gate kits have recorded on the a7 IV since 18 Nov 2026 and on other bodies since.
