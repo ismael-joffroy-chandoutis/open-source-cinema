@@ -1,5 +1,7 @@
 # Changes
 
+- 25 Dec 2026, Which-Camera-Next-2026-11-30.md: the article said on 16 Dec 2026 that no raw build was published for the EOS M50. nlantz79's experimental builds had been online since 11 Dec 2026.
+- 25 Dec 2026, schemas 10 and 12: the EOS M50 and the EOS M6 Mark II move to the bodies with an installable raw build (24 Dec 2026).
 - 20 Dec 2026, Which-Camera-Next-2026-11-30.md: the Tall frame of the EOS R fork was said to take 38.2 ms to read with Canon's normal 4K line. The fork's table now gives 38.9 ms for the 2694 sensor rows that frame actually records; the Fast readout figure, 33.8 ms, is unchanged.
 - 17 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the GH7 tool (5 Dec 2026) was called the first Panasonic tool with public source. S5 Unlocker (releases since November 2026) and NOVA for the GX80 (2 Dec 2026) came before it.
 - 17 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: ARRI LogC3 and internal ProRes on the Panasonic S9 were listed among the modes close to release. On 16 Dec 2026 the author wrote that he will probably not release them, then that he may enable LogC3.
