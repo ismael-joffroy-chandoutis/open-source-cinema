@@ -1,5 +1,8 @@
 # Changes
 
+- 26 Dec 2026, Which-Camera-Next-2026-11-30.md: the EOS R and R8 were called the only Canon bodies where raw wider than 4K was a real prospect. The EOS R6 builds already recorded 5496x1920, and one now records 5496x3656. The R6 was also missing from the status and price table.
+- 26 Dec 2026, Which-Camera-Next-2026-11-30.md: the EOS R6 was said to need a restart between open gate and raw. The two now work together.
+- 26 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: ARIA Log on the Lumix S5 was said to replace V-Log. Since S5 Unlocker 3.1 (21 Dec 2026) it uses a separate picture style.
 - 25 Dec 2026, Which-Camera-Next-2026-11-30.md: the article said on 16 Dec 2026 that no raw build was published for the EOS M50. nlantz79's experimental builds had been online since 11 Dec 2026.
 - 25 Dec 2026, schemas 10 and 12: the EOS M50 and the EOS M6 Mark II move to the bodies with an installable raw build (24 Dec 2026).
 - 20 Dec 2026, Which-Camera-Next-2026-11-30.md: the Tall frame of the EOS R fork was said to take 38.2 ms to read with Canon's normal 4K line. The fork's table now gives 38.9 ms for the 2694 sensor rows that frame actually records; the Fast readout figure, 33.8 ms, is unchanged.
