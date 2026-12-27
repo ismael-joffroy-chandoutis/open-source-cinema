@@ -1,5 +1,7 @@
 # Changes
 
+- 27 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the Arcane Lantern kits for Sony bodies were said to leave nothing behind after a battery pull. Some earlier kits changed a setting that the camera saves (5.7K on the a7 IV, a7C II, a6700 and FX30, noise reduction on the a7 IV and FX3).
+- 27 Dec 2026, Which-Camera-Next-2026-11-30.md and Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the EOS R6 freeze with open gate in automatic exposure was listed as open. The author closed it on 26 Dec 2026 without being able to reproduce it.
 - 26 Dec 2026, Which-Camera-Next-2026-11-30.md: the EOS R and R8 were called the only Canon bodies where raw wider than 4K was a real prospect. The EOS R6 builds already recorded 5496x1920, and one now records 5496x3656. The R6 was also missing from the status and price table.
 - 26 Dec 2026, Which-Camera-Next-2026-11-30.md: the EOS R6 was said to need a restart between open gate and raw. The two now work together.
 - 26 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: ARIA Log on the Lumix S5 was said to replace V-Log. Since S5 Unlocker 3.1 (21 Dec 2026) it uses a separate picture style.
