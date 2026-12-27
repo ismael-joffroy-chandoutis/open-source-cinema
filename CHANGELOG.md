@@ -1,5 +1,7 @@
 # Changes
 
+- 27 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the two Sigma bodies were called the only ones in the section beyond Canon whose files fit a CinemaDNG chain, and no raw video was listed for Sony. Two modified firmwares for the a7 IV record raw video (public since 21 and 24 Dec 2026 at the latest), one of them in CinemaDNG.
+- 27 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the a7R V was missing from the Sony bodies with a working open gate kit.
 - 27 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the Arcane Lantern kits for Sony bodies were said to leave nothing behind after a battery pull. Some earlier kits changed a setting that the camera saves (5.7K on the a7 IV, a7C II, a6700 and FX30, noise reduction on the a7 IV and FX3).
 - 27 Dec 2026, Which-Camera-Next-2026-11-30.md and Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the EOS R6 freeze with open gate in automatic exposure was listed as open. The author closed it on 26 Dec 2026 without being able to reproduce it.
 - 26 Dec 2026, Which-Camera-Next-2026-11-30.md: the EOS R and R8 were called the only Canon bodies where raw wider than 4K was a real prospect. The EOS R6 builds already recorded 5496x1920, and one now records 5496x3656. The R6 was also missing from the status and price table.
