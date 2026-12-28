@@ -1,5 +1,7 @@
 # Changes
 
+- 28 Dec 2026, Which-Camera-Next-2026-11-30.md, schemas 10 and 12: raw video on the 7D Mark II was described as unreleased. An unofficial build has been downloadable since 13 Dec 2026, and the official source has recorded full-width raw on this body since 23 Sep 2025.
+- 28 Dec 2026, Which-Camera-Next-2026-11-30.md and Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: a freeze of the EOS R6 build was put down to the sharpness setting. The author traced it to Clarity and Auto Lighting Optimizer with open gate on, and fixed it in v0.5.14 (27 Dec 2026).
 - 27 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the two Sigma bodies were called the only ones in the section beyond Canon whose files fit a CinemaDNG chain, and no raw video was listed for Sony. Two modified firmwares for the a7 IV record raw video (public since 21 and 24 Dec 2026 at the latest), one of them in CinemaDNG.
 - 27 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the a7R V was missing from the Sony bodies with a working open gate kit.
 - 27 Dec 2026, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the Arcane Lantern kits for Sony bodies were said to leave nothing behind after a battery pull. Some earlier kits changed a setting that the camera saves (5.7K on the a7 IV, a7C II, a6700 and FX30, noise reduction on the a7 IV and FX3).
