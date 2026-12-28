@@ -42,7 +42,7 @@
 <line x1="703" y1="415" x2="992" y2="415" class="ln" style="stroke-width:6;stroke-opacity:.5"/>
 <text x="16" y="451" class="t b">EOS 90D</text><text x="150" y="451" class="mu">no developer</text>
 <line x1="754" y1="446" x2="871" y2="446" class="ln" style="stroke-width:6;stroke-opacity:.5"/>
-<text x="16" y="482" class="t b">EOS R</text><text x="150" y="482" class="mu">public fork, 4K lossless at 1.7x crop</text>
+<text x="16" y="482" class="t b">EOS R</text><text x="150" y="482" class="mu">fork: 4K at 1.7x crop, full width in 1x3</text>
 <line x1="786" y1="477" x2="896" y2="477" class="lnr" style="stroke-width:6"/>
 <circle cx="910" cy="477" r="7" class="frs"/>
 <text x="16" y="513" class="t b">EOS R6</text><text x="150" y="513" class="mu">public builds, CRX raw up to 5496x3656</text>
@@ -54,4 +54,4 @@
 <circle cx="23" cy="621" r="7" class="frs"/><text x="36" y="626" class="t">installable today</text>
 <circle cx="323" cy="621" r="7" class="bxr"/><text x="336" y="626" class="t">recorded, not released</text>
 <circle cx="623" cy="621" r="7" class="bxd"/><text x="636" y="626" class="t">code announced, nothing shown</text>
-<line x1="916" y1="621" x2="946" y2="621" class="ln" style="stroke-width:6;stroke-opacity:.5"/><text x="956" y="626" class="t">no raw</text><text x="16" y="644" class="mu">Discord status: 2020 to 6 Dec 2026; 7D Mark II (28 Dec), EOS R6 (26 Dec), M50 and M6 Mark II (25 Dec) updated from GitHub. Prices: MPB France page copies.</text></svg>
+<line x1="916" y1="621" x2="946" y2="621" class="ln" style="stroke-width:6;stroke-opacity:.5"/><text x="956" y="626" class="t">no raw</text><text x="16" y="644" class="mu">Discord status: 2020 to 6 Dec 2026; 7D Mark II and EOS R (28 Dec), EOS R6 (26 Dec), M50 and M6 Mark II (25 Dec) updated from GitHub. Prices: MPB France page copies.</text></svg>

@@ -25,7 +25,7 @@
 <text x="16" y="320" class="t b" text-anchor="start">EOS R</text>
 <rect x="495.1" y="304" width="46.8" height="22" class="frs"/>
 <text x="549.8" y="320" class="t" text-anchor="start">EUR 659 to 769</text>
-<text x="16" y="338" class="raw" text-anchor="start">4K lossless 10-bit, 1.7x crop</text>
+<text x="16" y="338" class="raw" text-anchor="start">4K lossless at 1.7x crop; full width in 1x3, 2240x3780</text>
 <text x="16" y="378" class="t b" text-anchor="start">EOS R6</text>
 <rect x="578.0" y="362" width="146.6" height="22" class="frs"/>
 <text x="732.6" y="378" class="t" text-anchor="start">EUR 854 to 1,199</text>
@@ -52,5 +52,5 @@
 <line x1="1150.0" y1="542" x2="1150.0" y2="548" class="ln"/>
 <text x="1150.0" y="566" class="mu" text-anchor="middle">2,200</text>
 <text x="1150" y="586" class="mu" text-anchor="end">EUR, used</text>
-<text x="16" y="614" class="mu" text-anchor="start">Sources: MPB France product pages; Magic Lantern forum and repositories; Bilal Fakhouri; Andrew Reid (EOSHD). Read 26 Nov to 26 Dec 2026.</text>
+<text x="16" y="614" class="mu" text-anchor="start">Sources: MPB France product pages; Magic Lantern forum and repositories; Bilal Fakhouri; Andrew Reid (EOSHD). Read 26 Nov to 28 Dec 2026.</text>
 </svg>
