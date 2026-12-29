@@ -1,5 +1,6 @@
 # Changes
 
+- 29 Dec 2026, Which-Camera-Next-2026-11-30.md, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: the EOS R build v5.144 was given as the one to download. It most likely shares a fault of v5.143 that can leave the camera stuck after a clip; v5.148 (28 Dec 2026) fixes it.
 - 28 Dec 2026, Which-Camera-Next-2026-11-30.md, Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md, schemas 07 and 12: the EOS R was said to have no 1x3 mode, and its open gate and high frame rate raw to exist in the source only. Builds v5.143 and v5.144 (28 Dec 2026) can be downloaded with both, and add a 1x3 mode across the full sensor width.
 - 28 Dec 2026, Which-Camera-Next-2026-11-30.md, schemas 10 and 12: raw video on the 7D Mark II was described as unreleased. An unofficial build has been downloadable since 13 Dec 2026, and the official source has recorded full-width raw on this body since 23 Sep 2025.
 - 28 Dec 2026, Which-Camera-Next-2026-11-30.md and Cheap-Bodies-Phones-Film-Emulation-2026-11-30.md: a freeze of the EOS R6 build was put down to the sharpness setting. The author traced it to Clarity and Auto Lighting Optimizer with open gate on, and fixed it in v0.5.14 (27 Dec 2026).
